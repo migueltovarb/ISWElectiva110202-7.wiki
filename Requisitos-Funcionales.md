@@ -97,6 +97,6 @@ Como administrador, quiero que el sistema de inventario se integre con la plataf
 RQF-027 - Sincronización con Herramientas de Contabilidad:
 Como administrador, quiero que los movimientos de inventario se sincronicen con el sistema de contabilidad para asegurar que las finanzas del almacén estén actualizadas y reflejen los cambios en el stock.
 
-![image](https://github.com/user-attachments/assets/9325b3bf-4fe4-4471-980f-ad04fc0cc445)
 
+![Untitled (1)](https://github.com/user-attachments/assets/87ccf340-3014-4979-9787-3cd52162996e)
 
