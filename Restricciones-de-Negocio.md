@@ -38,8 +38,3 @@ El sistema debe proporcionar mensajes claros y descriptivos en caso de errores o
 
 Todas las críticas deben registrarse en un registro de auditoría con detalles de usuario, fecha de acciones y acción realizadas.
 Los registros deben almacenarse por al menos 6 meses para futuras auditorías.
-
-![image](https://github.com/user-attachments/assets/75733117-739d-46b4-80ce-ac255af07e09)
-
-
-![image](https://github.com/user-attachments/assets/5eafad14-ce9a-4ce8-a5eb-076274e14cc9)
