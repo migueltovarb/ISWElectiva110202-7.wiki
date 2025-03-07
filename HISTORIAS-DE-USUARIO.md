@@ -42,7 +42,7 @@ Criterios de aceptación:
 
 ![image](https://github.com/user-attachments/assets/6132aaa2-545b-43a8-9c10-76f79797833a)
 
-GESTION DE USUARIOS Y PERMISOS 
+GESTION DE USUARIOS Y PERMISOS - HU004
 Descripción:
 Como administrador, quiero gestionar los usuarios y sus permisos para controlar el acceso y las acciones en la plataforma.
 
@@ -54,6 +54,22 @@ Criterios de aceptación:
 ![image](https://github.com/user-attachments/assets/99448ca2-4ab5-4f22-9896-26ad36a185ba)
 
 ![image](https://github.com/user-attachments/assets/30a7ceb3-93b2-4202-a8f0-eafff76a690e)
+
+AUDITORIA DE INVENTARIO - HU005
+Descripción:
+Como auditor, quiero consultar los registros de entradas y salidas para verificar la exactitud de los movimientos de inventario.
+
+Criterios de aceptación:
+	1.	Se debe permitir filtrar registros por fecha, usuario y producto.
+	2.	Los registros deben incluir detalles como cantidad, fecha y usuario que realizó la acción.
+	3.	No se debe permitir la edición de registros pasados.
+
+
+
+![image](https://github.com/user-attachments/assets/45b43a0a-4ff1-46c4-9a98-c0a904932833)
+![image](https://github.com/user-attachments/assets/05cba23d-260e-42ad-908b-7cc1dccc10b6)
+
+
 
 
 
