@@ -48,3 +48,4 @@ RQNF-016 - Mensajes Claros en Errores o Restricciones: El sistema debe proporcio
 RQNF-017 - Registro de Eventos Críticos: Todos los eventos críticos relacionados con el inventario (entradas, salidas, cambios de stock, eliminaciones) deben ser registrados en un log de auditoría detallado, con información sobre el usuario, fecha y tipo de acción realizada.
 
 RQNF-018 - Retención de Registros de Auditoría: Los registros de auditoría deben ser almacenados durante al menos 6 meses, permitiendo su consulta en caso de una futura revisión o auditoría, garantizando la trazabilidad.
+![Untitled (1)](https://github.com/user-attachments/assets/d9b44849-012e-4e28-bbe5-c6123f4fdce7)
