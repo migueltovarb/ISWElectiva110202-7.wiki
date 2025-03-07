@@ -212,7 +212,7 @@ Criterios de aceptación:
 
 
 
-GENERACION DE ORDENES DE COMPRA AUTOMATICAS 
+GENERACION DE ORDENES DE COMPRA AUTOMATICAS - HU017
 
 Descripción: Generar órdenes de compra automáticas cuando el stock de un producto llegue a un nivel bajo.
 
