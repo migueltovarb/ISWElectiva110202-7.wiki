@@ -11,7 +11,7 @@ Como administrador, quiero evitar registrar productos duplicados en el inventari
 
 RQF-004 - Visualización de Productos:
 Como usuario, quiero poder visualizar todos los productos en el inventario con sus detalles relevantes (nombre, código, cantidad, categoría) para realizar consultas de manera eficiente.
-![image](https://github.com/user-attachments/assets/e24ac9ea-c720-44c0-9497-00933c3b5736)
+![image](https://github.com/user-attachments/assets/cbef240f-354b-4109-966c-c35bcf080826)
 
 2. Gestión de Stock y Alertas
 
@@ -23,8 +23,7 @@ Como empleado, quiero configurar alertas para recibir notificaciones cuando el s
 
 RQF-007 - Control de Cantidades Negativas:
 Como empleado, quiero que el sistema valide que no se pueda registrar una cantidad negativa al modificar el stock de un producto para evitar errores de inventario.
-![image](https://github.com/user-attachments/assets/ce3a9b87-f2ab-4395-8314-e6836d67d8b0)
-
+![image](https://github.com/user-attachments/assets/80d07636-2a9b-4741-8178-897cc9ab48a0)
 3. Gestión de Usuarios y Permisos
 
 RQF-008 - Gestión de Usuarios:
@@ -36,7 +35,7 @@ Como administrador, quiero asignar roles y permisos a los usuarios (empleados, a
 RQF-010 - Bloqueo de Accesos No Autorizados:
 Como administrador, quiero bloquear el acceso de usuarios no autorizados para garantizar que solo los roles correspondientes tengan acceso a funcionalidades críticas.
 
-![image](https://github.com/user-attachments/assets/8f096aa5-c35a-4c30-9455-68553896fcca)
+![image](https://github.com/user-attachments/assets/99c2b959-8814-4370-bd8b-8b46f731b393)
 4. Auditoría y Registro de Movimientos
 
 RQF-011 - Registro de Movimientos de Inventario:
@@ -50,8 +49,7 @@ Como administrador, quiero mantener un historial de las acciones realizadas en e
 
 RQF-014 - Bloqueo de Edición de Registros Pasados:
 Como auditor, quiero evitar que se editen registros anteriores en el historial de inventario para mantener la integridad de los datos.
-![image](https://github.com/user-attachments/assets/61d5bef3-7477-4af2-aa07-007b269a40aa)
-
+![image](https://github.com/user-attachments/assets/8e29162b-03ca-4129-a65b-66fb38fb4af2)
 5. Búsqueda y Filtrado de Productos
 
 RQF-015 - Búsqueda de Productos por Nombre:
@@ -63,7 +61,7 @@ Como usuario, quiero poder filtrar los productos por atributos adicionales (como
 RQF-017 - Paginación de Resultados de Búsqueda:
 Como usuario, quiero que los resultados de búsqueda de productos estén paginados para poder navegar eficientemente a través de grandes cantidades de productos.
 
-![image](https://github.com/user-attachments/assets/f7ebea7b-ad15-474f-8593-2a540e3b0ab1)
+![image](https://github.com/user-attachments/assets/121f7c8a-af65-4ce5-a091-3983d365c968)
 6. Reportes y Generación de Informes
 
 RQF-018 - Generación de Reportes de Inventario:
@@ -74,7 +72,7 @@ Como administrador, quiero poder descargar los reportes generados en formatos co
 
 RQF-020 - Restricción de Acceso a Reportes:
 Como administrador, quiero restringir el acceso a los reportes de inventario solo a los usuarios con permisos de administración para proteger la información sensible.
-![image](https://github.com/user-attachments/assets/d6449e71-0d9c-44d7-a44a-c289085f166f)
+![image](https://github.com/user-attachments/assets/f8a67461-0918-43f8-8ba0-93a24c428f2e)
 7. Devoluciones y Manejo de Productos Retornados
 
 RQF-021 - Registro de Devoluciones de Productos:
@@ -86,8 +84,7 @@ Como encargado de almacén, quiero determinar si los productos devueltos se rein
 RQF-023 - Historial de Devoluciones:
 Como administrador, quiero consultar el historial de devoluciones para realizar un seguimiento de las devoluciones y la calidad de los productos.
 
-![image](https://github.com/user-attachments/assets/dbd16ff8-2f45-4e07-af71-cbcb83b143b2)
-
+![image](https://github.com/user-attachments/assets/3359a327-2d67-4181-b207-c73674e2b377)
 
 8. Seguridad y Privacidad
 
@@ -96,8 +93,7 @@ Como administrador, quiero asegurarme de que el acceso al sistema esté protegid
 
 RQF-025 - Control de Acceso a Funcionalidades:
 Como administrador, quiero gestionar los permisos de acceso a las distintas funcionalidades del sistema para controlar quién puede modificar, consultar o generar reportes de inventario.
-![image](https://github.com/user-attachments/assets/4852b95e-0f9e-415a-849e-0611ac45e805)
-
+![image](https://github.com/user-attachments/assets/b64d647c-8bc6-4841-845f-933dde612da8)
 
 9. Integración con Otros Sistemas
 
@@ -106,8 +102,7 @@ Como administrador, quiero que el sistema de inventario se integre con la plataf
 
 RQF-027 - Sincronización con Herramientas de Contabilidad:
 Como administrador, quiero que los movimientos de inventario se sincronicen con el sistema de contabilidad para asegurar que las finanzas del almacén estén actualizadas y reflejen los cambios en el stock.
-![image](https://github.com/user-attachments/assets/93f674a4-ebba-4d81-90d3-8bed36008181)
-
+![image](https://github.com/user-attachments/assets/770b144b-f106-4f12-abae-858f84f95c4b)
 
 
 
