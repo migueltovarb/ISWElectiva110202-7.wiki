@@ -10,6 +10,8 @@ Criterios de aceptación:
 
 ![image](https://github.com/user-attachments/assets/56a91fb1-cd02-4b1e-96d9-bbbc9bd2f922)
 
+![image](https://github.com/user-attachments/assets/7dc35d09-2851-4c11-991b-7c7bfe64a32b)
+
 
 ACTUALIZACION DE STOCK - HU002
 
@@ -23,6 +25,8 @@ Criterios de aceptación:
 	4.	Debe generar alertas si el stock está por debajo del mínimo.
 
 ![image](https://github.com/user-attachments/assets/a7014319-f672-412c-801c-92efda3b844f)
+
+![image](https://github.com/user-attachments/assets/a4bf4f91-af4f-4483-a0c3-ca7e03ee32ba)
 
 NOTIFICACION DE STOCK BAJO - HU003
 
@@ -38,6 +42,7 @@ Criterios de aceptación:
 
 
 
+![image](https://github.com/user-attachments/assets/6132aaa2-545b-43a8-9c10-76f79797833a)
 
 
 
