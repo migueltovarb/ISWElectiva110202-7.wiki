@@ -70,6 +70,18 @@ Criterios de aceptación:
 ![image](https://github.com/user-attachments/assets/05cba23d-260e-42ad-908b-7cc1dccc10b6)
 
 
+BUSQUEDA Y FILTRADO DE PRODUCTOS - HU006
+Descripción:
+Como usuario del sistema, quiero buscar productos por nombre, código o categoría para localizar rápidamente la información de un artículo.
+
+Criterios de aceptación:
+	1.	El sistema debe permitir búsquedas por coincidencia parcial o exacta.
+	2.	Los resultados deben mostrar nombre, código, stock y ubicación en almacén.
+	3.	La búsqueda debe ser rápida y sin recargar la página.
+
+![image](https://github.com/user-attachments/assets/cd8283bf-8e8d-4ac3-a0e8-1d5a67dab209)
+![image](https://github.com/user-attachments/assets/25c10e23-ebd7-46ac-91a5-8ca38089ff1d)
+
 
 
 
