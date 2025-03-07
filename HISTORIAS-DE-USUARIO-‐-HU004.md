@@ -8,3 +8,5 @@ Criterios de aceptación:
 	3.	Los permisos deben restringir acceso a ciertas funciones según el rol.
 
 ![image](https://github.com/user-attachments/assets/99448ca2-4ab5-4f22-9896-26ad36a185ba)
+
+![image](https://github.com/user-attachments/assets/30a7ceb3-93b2-4202-a8f0-eafff76a690e)
