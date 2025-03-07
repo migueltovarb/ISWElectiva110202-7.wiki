@@ -83,6 +83,20 @@ Criterios de aceptación:
 ![image](https://github.com/user-attachments/assets/25c10e23-ebd7-46ac-91a5-8ca38089ff1d)
 
 
+GENERACIÓN DE REPORTES DE INVENTARIO - HU007
+
+Descripción:
+Como administrador, quiero generar reportes de inventario para evaluar el estado del stock.
+
+Criterios de aceptación:
+	1.	Debe generar reportes en formatos PDF y Excel.
+	2.	Debe incluir nombre, cantidad, categoría y precio de los productos.
+	3.	Debe permitir filtrar por fecha, categoría y nivel de stock.
+
+![image](https://github.com/user-attachments/assets/87deebe1-87fa-4c94-af52-991c24f2c2d4)
+![image](https://github.com/user-attachments/assets/2ed508dc-58d0-44f7-beaa-821541aec493)
+
+
 
 
 
