@@ -197,6 +197,19 @@ Criterios de aceptación:
 ![image](https://github.com/user-attachments/assets/a3df36ac-4666-4405-a8bf-4123d7744a72)
 ![image](https://github.com/user-attachments/assets/b673fcc9-3d67-4d20-834d-67a99af194a0)
 
+GESTION DE DEVOLUCION POR CLIENTES - HU016
+
+Descripción: Registrar devoluciones de productos por parte de los clientes para tener un control adecuado del inventario.
+
+Criterios de aceptación:
+	1.	Registrar devoluciones con detalles como cantidad, motivo y estado del producto.
+	2.	Permitir reincorporar los productos devueltos al inventario o descartarlos.
+	3.	Generar un reporte mensual de devoluciones.
+
+![image](https://github.com/user-attachments/assets/fbc7cdd8-d157-4760-aeb6-5e91a3c7f096)
+
+![image](https://github.com/user-attachments/assets/74aefcb6-82a4-477e-b6d0-bbfde5757ff2)
+
 
 
 GENERACION DE ORDENES DE COMPRA AUTOMATICAS 
