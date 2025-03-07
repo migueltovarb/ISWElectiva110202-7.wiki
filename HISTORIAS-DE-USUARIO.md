@@ -97,6 +97,21 @@ Criterios de aceptación:
 ![image](https://github.com/user-attachments/assets/2ed508dc-58d0-44f7-beaa-821541aec493)
 
 
+REGISTRO DE DEVOLUCIONES DE PRODUCTOS - HU008
+
+Descripción:
+
+Como encargado de almacén, quiero registrar devoluciones de productos para mantener un control de los productos retornados.
+
+Criterios de aceptación:
+	1. Se debe registrar el producto devuelto, cantidad y motivo de la devolución.
+	2. Debe quedar registrado si el producto vuelve al stock o se descarta.
+	3. Se debe guardar un historial de devoluciones con fecha y usuario responsable.
+
+
+![image](https://github.com/user-attachments/assets/59895895-6986-46f7-b104-3fb52507854a)
+![image](https://github.com/user-attachments/assets/5ad3a92a-2914-40e7-ba3c-6046710f72b2)
+
 
 
 
