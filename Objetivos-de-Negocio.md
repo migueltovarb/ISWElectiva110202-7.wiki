@@ -12,6 +12,12 @@ Tiempo de cumplimiento: 6 meses Mejora esperada: Respuesta rápida a la demanda 
 
 Tiempo de cumplimiento: 12 meses Mejora esperada: Protección de datos sensibles, cumplimiento normativo y prevención de accesos indebidos. Mejorar la trazabilidad del inventario
 
+![image](https://github.com/user-attachments/assets/4bdaf3b8-bb49-4df7-b7b8-9313fefd047a)
+
+![image](https://github.com/user-attachments/assets/ff6747e6-e7bb-4cca-ba5c-f3de67dfb989)
+
+
+
 Tiempo de cumplimiento: 12 meses Mejora esperada: Transparencia en la cadena de suministro, facilitando auditorías y localización de productos. Facilitar el uso para los empleados
 
 Tiempo de cumplimiento: 4 meses Mejora esperada: Reducción de errores operativos y rápida adopción del sistema. Asegurar la integridad y disponibilidad del sistema
