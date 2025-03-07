@@ -5,7 +5,6 @@ Rendimiento:
 La búsqueda de productos debe completarse en menos de 2 segundos en condiciones normales de operación.
 La carga de listas de proveedores con más de 500 registros no debe superar los 3 segundos.
 El sistema debe procesar operaciones simultáneas sin afectar la velocidad de respuesta.
-![image](https://github.com/user-attachments/assets/fa4263c8-691b-4c1b-8472-613c9f43137c)
 
 Escalabilidad:
 
