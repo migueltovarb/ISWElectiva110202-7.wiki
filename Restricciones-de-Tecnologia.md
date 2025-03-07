@@ -7,3 +7,4 @@ El lenguaje de desarrollo principal debe ser Python. Justificación: El equipo d
 El sistema debe integrarse con el ERP SAP, aprovechando los servicios web existentes para la gestión de stock. Justificación: Se busca mantener la coherencia de datos y capitalizar la inversión previa en SAP. Limitación de Equipo de Arquitectura
 
 El equipo de arquitectura solo estará disponible durante 4 meses para la definición del diseño y la supervisión inicial. Justificación: Responde a un contrato de consultoría con recursos limitados.
+![Captura de pantalla 2025-03-07 080040](https://github.com/user-attachments/assets/b003db3d-0241-4c53-bec0-b5b8830c4ebf)
