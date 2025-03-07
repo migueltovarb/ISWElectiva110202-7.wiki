@@ -16,8 +16,6 @@ Tiempo de cumplimiento: 12 meses Mejora esperada: Protección de datos sensibles
 
 ![image](https://github.com/user-attachments/assets/ff6747e6-e7bb-4cca-ba5c-f3de67dfb989)
 
-
-
 Tiempo de cumplimiento: 12 meses Mejora esperada: Transparencia en la cadena de suministro, facilitando auditorías y localización de productos. Facilitar el uso para los empleados
 
 Tiempo de cumplimiento: 4 meses Mejora esperada: Reducción de errores operativos y rápida adopción del sistema. Asegurar la integridad y disponibilidad del sistema
