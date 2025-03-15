@@ -1,11 +1,12 @@
 | **Encabezado**                    | **Detalle**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[HU001](#hu001)    | HU001                                                                                                                      |
-| **Nombre del Producto (*)**       | Cuadro de texto para ingresar el nombre del producto.                                                                                                            |
-| **Código Único (*)**              | Cuadro de texto para ingresar el código. Incluye botón "Verificar duplicados" y zona para mensajes de validación (ej. "Código disponible").                        |
-| **Categoría (*)**                 | Menú desplegable con opciones: "Seleccione una categoría...", "Materias Primas", "Productos Terminados", etc.                                                      |
-| **Cantidad (*)**                  | Cuadro de texto numérico para ingresar la cantidad.                                                                                                              |
-| **Precio (*)**                    | Cuadro de texto numérico para ingresar el precio.                                                                                                                 |
-| **Imagen del Producto**           | Botón "Cargar Imagen" para adjuntar una foto del producto.                                                                                                        |
-| **Botones de Acción**             | "Guardar" (valida y registra el producto) y "Cancelar" (descarta cambios).                                                                                          |
-| **Nota**                          | "La fecha y el usuario se registran automáticamente al guardar el producto."                                                                                      |
+|[HU001](#hu001)    | HU001                                                                                                                      |
+|[HU001](#hu001)    | HU001                                                                                                                      |
+|[HU001](#hu001)    | HU001                                                                                                                      |
+|[HU001](#hu001)    | HU001                                                                                                                      |
+|[HU001](#hu001)    | HU001                                                                                                                      |
+|[HU001](#hu001)    | HU001                                                                                                                      |
+|[HU001](#hu001)    | HU001                                                                                                                      |
+|[HU001](#hu001)    | HU001                                                                                                                      |
+|[HU001](#hu001)    | HU001                                                                                                                      |
