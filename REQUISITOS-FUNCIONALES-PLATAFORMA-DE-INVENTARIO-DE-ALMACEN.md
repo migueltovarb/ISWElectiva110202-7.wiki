@@ -1,6 +1,6 @@
 | **Encabezado**                    | **Detalle**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[HU001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/2)   | HU001                                                                                            |
+|[HU001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/2)   | REGISTRO DE PRODUCTOS - HU001                                                                                          |
 |[HU002](#hu001)    | HU001                                                                                                                      |
 |[HU003](#hu001)    | HU001                                                                                                                      |
 |[HU004](#hu001)    | HU001                                                                                                                      |
