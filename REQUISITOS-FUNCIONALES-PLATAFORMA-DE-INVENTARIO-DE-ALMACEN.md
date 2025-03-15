@@ -1,6 +1,6 @@
 | **Encabezado**                    | **Detalle**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| #hu001[Hu001] | HU001                                                                                                                      |
+|[- HU001](#hu001)    | HU001                                                                                                                      |
 | **Nombre del Producto (*)**       | Cuadro de texto para ingresar el nombre del producto.                                                                                                            |
 | **Código Único (*)**              | Cuadro de texto para ingresar el código. Incluye botón "Verificar duplicados" y zona para mensajes de validación (ej. "Código disponible").                        |
 | **Categoría (*)**                 | Menú desplegable con opciones: "Seleccione una categoría...", "Materias Primas", "Productos Terminados", etc.                                                      |
