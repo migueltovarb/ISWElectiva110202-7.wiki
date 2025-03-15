@@ -1,7 +1,7 @@
 | **HISTORIA DE USUARIO**                    | **NOMBRE**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[HU001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/2)   | REGISTRO DE PRODUCTOS                                                                                     |
-|[HU002](#hu001)    | HU001                                                                                                                      |
+|[HU002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/3)    | ACTUALIZACIÓN DE STOCK                                                                                                                   |
 |[HU003](#hu001)    | HU001                                                                                                                      |
 |[HU004](#hu001)    | HU001                                                                                                                      |
 |[HU005](#hu001)    | HU001                                                                                                                      |
