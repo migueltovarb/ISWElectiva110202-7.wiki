@@ -1,6 +1,6 @@
 REQUISITOS FUNCIONALES
 | REQUISITO                   |NOMBRE                                                                                                                                                 |
-|-----------------------------------|---* ----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |RF001 | REGISTRO DE PRODUCTOS: El sistema debe permitir registrar productos ingresando los campos: nombre, código único, categoría, cantidad y precio.                                                                                   |
 |RF002 | VALIDACIÓN DE CÓDIGO ÚNICO: El sistema debe validar que el código único no se repita, mostrando un mensaje de error si ya existe y una confirmación.                                                                               |
 |RF003 | MENÚ DESPLEGABLE DE CATEGORÍA: El sistema debe presentar el campo "Categoría" como un menú desplegable con opciones predefinidas (ej.: "Materias Primas", "Productos Terminados", "Herramientas y Equipos", "Consumibles", "Repuestos", "Productos Perecederos", "Productos No Perecederos").                                                                                   |
