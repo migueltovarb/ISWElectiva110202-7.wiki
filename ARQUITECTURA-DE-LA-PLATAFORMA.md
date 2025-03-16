@@ -22,17 +22,17 @@
 |[RESNEG004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/28) | COSTOS DE OPERACIÓN                                                                               |
 |[RESNEG005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/29) | CUMPLIMIENTO NORMATIVO                                                                                  |
 
+### 2.2 RESTRICCIONES DE USUARIO
+| **RESTRICCION**                    | **NOMBRE**         
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[RESTU001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/30) | TIEMPO DE ENTREGA                                                                                |
+|[RESTUG002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/31) | DISPONIBILIDAD MÍNIMA                                                                                  |
+|[RESTUG003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/32) | ESCALABILIDAD DE USUARIOS                                                                                  |
+|[RESTUG004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/33) | COSTOS DE OPERACIÓN                                                                               |
 
 
+### 2.3 RESTRICCIONES DE CALIDAD
 
-### 2.2 Restricciones de Usuario
-
-### 2.3 Restricciones de Calidad
-- Rendimiento en Operaciones Clave: Las búsquedas de productos y la generación de reportes deben completarse en menos de 3 segundos en condiciones normales, garantizando la eficiencia operativa descrita en las historias de usuario.
-- Actualización en Tiempo Real: Cambios en el inventario (entradas, salidas, devoluciones) deben verse reflejados al instante para mantener la integridad de la información y cumplir con los requisitos de notificación de stock bajo.
-- Seguridad de la Información: Se implementarán prácticas de cifrado de contraseñas, protección contra inyección SQL y manejo seguro de sesiones, en consonancia con las exigencias de confidencialidad y los roles definidos.
-- Mantenibilidad: El diseño y la arquitectura deben permitir la incorporación de nuevas funcionalidades (por ejemplo, integración con otros sistemas de almacén) sin interrupciones prolongadas del servicio.
-- Soporte de Crecimiento en Inventario: El sistema debe tolerar un aumento sustancial en el número de productos y movimientos (por ejemplo, 30% adicional) sin degradar la experiencia de uso ni el tiempo de respuesta.
 
 ## 2.4 Restricciones Tecnológicas
 
