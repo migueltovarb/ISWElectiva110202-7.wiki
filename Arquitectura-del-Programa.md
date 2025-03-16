@@ -1,3 +1,21 @@
+# Restricciones de Negocio
+Las restricciones de negocio son limitaciones impuestas por la empresa o el mercado que afectan el desarrollo y mantenimiento del software. Algunas relacionadas con los escenarios de calidad pueden ser:
+
+* Tiempo de Respuesta para Usuarios Finales:
+
+* El sistema debe procesar y responder a solicitudes críticas (como generación de reportes o consultas de datos) en menos de 3 segundos, para garantizar una buena experiencia de usuario.
+* Disponibilidad del Sistema:
+
+* La plataforma debe estar operativa el 99.9% del tiempo, asegurando continuidad en los servicios esenciales.
+* Cumplimiento Normativo:
+
+* La aplicación debe cumplir con normas de seguridad y privacidad como ISO 27001 o GDPR, para proteger los datos de los usuarios.
+* Soporte de Crecimiento Empresarial:
+
+* El sistema debe ser escalable, soportando incrementos del 50% en usuarios sin afectar el rendimiento.
+* Reducción de Costos Operativos:
+
+* Se debe optimizar el uso de infraestructura para minimizar costos en servidores y bases de datos.
 # Objetivos de Negocio
 
 * Optimización de la Inversión Inicial y de Mantenimiento:
