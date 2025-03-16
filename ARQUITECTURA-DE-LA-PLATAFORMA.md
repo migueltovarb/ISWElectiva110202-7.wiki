@@ -64,16 +64,21 @@
 |[RESTECH007](https://github.com/migueltovarb/ISWElectiva110202-7/issues/45) | AUTENTICACIÓN                                                                            |
 |[RESTECH008](https://github.com/migueltovarb/ISWElectiva110202-7/issues/46) | CIFRADO DE DATOS SENSIBLES                                                                           |
 |[RESTECH009](https://github.com/migueltovarb/ISWElectiva110202-7/issues/47) | PROTECCIÓN CONTRA INYECCIÓN SQL                                                                               |
-|[RESTECH0010](https://github.com/migueltovarb/ISWElectiva110202-7/issues/48) | GESTIÓN DE CONEXIONES SEGURAS                                                                             |
+|[RESTECH010](https://github.com/migueltovarb/ISWElectiva110202-7/issues/48) | GESTIÓN DE CONEXIONES SEGURAS                                                                             |
 
 ### 2.4.3 Gestión de Concurrencia
-- Transacciones: El ORM de Django manejará las transacciones para asegurar que múltiples usuarios puedan operar simultáneamente sin generar conflictos en la base de datos.
-- Bloqueos y Consistencia: Cuando se realicen operaciones críticas (como actualización de stock), se garantizará la consistencia de los datos.
+| **RESTRICCION**                    | **NOMBRE**         
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[RESTECH011](https://github.com/migueltovarb/ISWElectiva110202-7/issues/49) | AUTENTICACIÓN                                                                            |
+|[RESTECH012](https://github.com/migueltovarb/ISWElectiva110202-7/issues/50) | CIFRADO DE DATOS SENSIBLES                                                                           |
 
 ### 2.4.4 Compatibilidad y Rendimiento en la Interfaz
-- Navegadores Modernos: La aplicación React será compatible con Chrome, Firefox y Edge en sus versiones más recientes.
-- Tiempos de Respuesta: Las búsquedas de inventario deberán completarse en menos de 2 segundos para mantener la eficiencia operativa.
-- Diseño Responsivo: La interfaz se adaptará a distintos tamaños de pantalla (desktop, tablet, móvil) sin sacrificar usabilidad.
+| **RESTRICCION**                    | **NOMBRE**         
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[RESTECH013](https://github.com/migueltovarb/ISWElectiva110202-7/issues/51) | NAVEGADORES MODERNOS                                                                            |
+|[RESTECH014](https://github.com/migueltovarb/ISWElectiva110202-7/issues/52) | TIEMPOS DE RESPUESTA                                                                             |
+|[RESTECH015](https://github.com/migueltovarb/ISWElectiva110202-7/issues/53) | DISEÑO RESPONSIVO                                                                              |
+
 
 
 
