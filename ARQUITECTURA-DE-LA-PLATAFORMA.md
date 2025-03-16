@@ -1,18 +1,7 @@
-| **OBJETIVOS DE NEGOCIO**                    | **NOMBRE**                                                                                                                                                       |
+OBJETIVOS DE NEGOCIO
+|
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[OBJETIVOPRINCIPAL](https://github.com/migueltovarb/ISWElectiva110202-7/issues/2)   | REGISTRO DE PRODUCTOS                                                                                   |
-
-El Objetivo Principal de nuestra plataforma de gestión de inventario de almacén es optimizar y automatizar los procesos de control de inventario en el almacén para reducir costos, minimizar errores operativos y brindar información precisa que facilite la toma de decisiones estratégicas.
-
--Optimización de la Inversión Inicial y de Mantenimiento: Garantizar que los recursos asignados para el desarrollo y mantenimiento del sistema de inventario se utilicen de manera eficiente, equilibrando funcionalidad y costo, a fin de lograr un retorno de inversión favorable.
-
--Reducción de Pérdidas y Errores Operativos: Disminuir los costos asociados a errores en la gestión del inventario (por ejemplo, productos obsoletos, devoluciones mal registradas o movimientos incorrectos) mediante controles y alertas en tiempo real que permitan acciones preventivas.
-
--Eficiencia en el Uso de Recursos: Implementar procesos y automatizaciones que optimicen la asignación de recursos (reduciendo tareas manuales y la dependencia de intervenciones humanas), lo cual se traduce en menores costos operativos y mayor productividad.
-
--Escalabilidad sin Incremento Excesivo de Costos: Diseñar una solución modular y escalable, de modo que la plataforma pueda crecer con las necesidades del negocio sin generar costos desproporcionados en infraestructura o mantenimiento, asegurando una evolución financiera sostenible.
-
-- Mejora en la Toma de Decisiones Financieras: Proporcionar reportes precisos y en tiempo real sobre el estado del inventario y las operaciones, facilitando la identificación de oportunidades para negociar mejores condiciones de compra, optimizar el reabastecimiento y reducir el costo total de propiedad del sistema.
+|[OBJ001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/2)   | REGISTRO DE PRODUCTOS                                                                                   |
 
 ---
 
