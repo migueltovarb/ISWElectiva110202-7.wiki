@@ -38,6 +38,7 @@
 |[RESCAL002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/35) | DISPONIBILIDAD MÍNIMA                                                                                  |
 |[RESCAL003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/36) | ESCALABILIDAD DE USUARIOS                                                                                  |
 |[RESCAL004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/37) | COSTOS DE OPERACIÓN                                                                               |
+|[RESCAL005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/38) | COSTOS DE OPERACIÓN                                                                               |
 
 ## 2.4 Restricciones Tecnológicas
 
