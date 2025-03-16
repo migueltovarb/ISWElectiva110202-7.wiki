@@ -1,6 +1,6 @@
 | **OBJETIVOS DE NEGOCIO**                    | **NOMBRE**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[OBJP](https://github.com/migueltovarb/ISWElectiva110202-7/issues/2)   | REGISTRO DE PRODUCTOS                                                                                   |
+|[OBJETIVOPRINCIPAL](https://github.com/migueltovarb/ISWElectiva110202-7/issues/2)   | REGISTRO DE PRODUCTOS                                                                                   |
 
 El Objetivo Principal de nuestra plataforma de gestión de inventario de almacén es optimizar y automatizar los procesos de control de inventario en el almacén para reducir costos, minimizar errores operativos y brindar información precisa que facilite la toma de decisiones estratégicas.
 
