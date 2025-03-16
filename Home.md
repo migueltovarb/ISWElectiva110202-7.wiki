@@ -17,7 +17,7 @@
 |[HU011](https://github.com/migueltovarb/ISWElectiva110202-7/issues/12)    | HU001                                                                                                                      |
 |[HU012](https://github.com/migueltovarb/ISWElectiva110202-7/issues/13)    | HU001                                                                                                                      |
 |[HU013](https://github.com/migueltovarb/ISWElectiva110202-7/issues/14)   | HU001                                                                                                                      |
-|[HU014](https://github.com/migueltovarb/ISWElectiva110202-7/issues/15) | HU001                                                                                                                      |
-|[HU015](https://github.com/migueltovarb/ISWElectiva110202-7/issues/16) | HU001                                                                                                                      |
+|[HU014](https://github.com/migueltovarb/ISWElectiva110202-7/issues/16) | HU001                                                                                                                      |
+|[HU015](https://github.com/migueltovarb/ISWElectiva110202-7/issues/15) | HU001                                                                                                                      |
 |[HU016](https://github.com/migueltovarb/ISWElectiva110202-7/issues/17) | GESTIÓN DE DEVOLUCIÓN POR CLIENTES                                                                                                                    |
 |[HU017](https://github.com/migueltovarb/ISWElectiva110202-7/issues/18) | GENERACIÓN DE ÓRDENES DE COMPRA AUTOMÁTICAS                                                                                                                    |
