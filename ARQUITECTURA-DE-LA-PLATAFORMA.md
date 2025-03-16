@@ -1,7 +1,7 @@
 OBJETIVOS DE NEGOCIO
-| **HISTORIA DE USUARIO**                    | **NOMBRE**         
+| **OBJETIVO**                    | **NOMBRE**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[OBJ001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/2)   | REGISTRO DE PRODUCTOS                                                                                   |
+|[OBJ001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/2)   | OPTIMIZAR Y AUTOMIZAR LOS PROCESOS DE CONTROL DE INVENTARIO EN EL ALMACÉN                                                                                  |
 
 ---
 
