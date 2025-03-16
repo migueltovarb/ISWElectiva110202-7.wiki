@@ -18,7 +18,7 @@
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[RESNEG001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/25) | TIEMPO DE ENTREGA                                                                                |
 |[RESNEG002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/26) | DISPONIBILIDAD MÍNIMA                                                                                  |
-|[RESNEG003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/27) | OPTIMIZAR Y AUTOMIZAR LOS PROCESOS DE CONTROL DE INVENTARIO EN EL ALMACÉN                                                                                  |
+|[RESNEG003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/27) | ESCALABILIDAD DE USUARIOS                                                                                  |
 |[RESNEG004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/28) | OPTIMIZAR Y AUTOMIZAR LOS PROCESOS DE CONTROL DE INVENTARIO EN EL ALMACÉN                                                                                  |
 |[RESNEG005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/29) | OPTIMIZAR Y AUTOMIZAR LOS PROCESOS DE CONTROL DE INVENTARIO EN EL ALMACÉN                                                                                  |
 
