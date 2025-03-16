@@ -25,8 +25,8 @@
 ### 2.2 RESTRICCIONES DE USUARIO
 | **RESTRICCION**                    | **NOMBRE**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[RESTU001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/30) | TIEMPO DE ENTREGA                                                                                |
-|[RESTU002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/31) | DISPONIBILIDAD MÍNIMA                                                                                  |
+|[RESTU001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/30) | FACILIDAD DE USO                                                                               |
+|[RESTU002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/31) | ACCESO MULTIPLATAFORMA                                                                               |
 |[RESTU003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/32) | ESCALABILIDAD DE USUARIOS                                                                                  |
 |[RESTU004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/33) | COSTOS DE OPERACIÓN                                                                               |
 
