@@ -2,6 +2,7 @@
 | **OBJETIVO**                    | **NOMBRE**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[OBJ001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/19) | OPTIMIZAR Y AUTOMIZAR LOS PROCESOS DE CONTROL DE INVENTARIO EN EL ALMACÉN                                                                                  |
+|[OBJ002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/20) | OPTIMIZAR Y AUTOMIZAR LOS PROCESOS DE CONTROL DE INVENTARIO EN EL ALMACÉN                                                                                  |
 
 ---
 
