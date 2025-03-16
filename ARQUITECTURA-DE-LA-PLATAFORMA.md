@@ -14,6 +14,10 @@
 
 ### 2.1 Restricciones de Negocio
 
+| **RESTRICCION**                    | **NOMBRE**         
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[RESNEG001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/25) | OPTIMIZAR Y AUTOMIZAR LOS PROCESOS DE CONTROL DE INVENTARIO EN EL ALMACÉN                                                                                  |
+
 
 ### 2.2 Restricciones de Usuario
 - Facilidad de Uso: La interfaz debe ser intuitiva y permitir que un usuario sin formación técnica realice tareas básicas (registro de productos, actualización de stock, etc.) en pocos pasos.
