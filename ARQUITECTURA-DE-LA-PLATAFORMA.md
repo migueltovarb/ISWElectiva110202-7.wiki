@@ -40,14 +40,16 @@
 |[RESCAL004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/37) | MANTENIBILLIDAD                                                                              |
 |[RESCAL005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/38) | SOPORTE DE CRECIMIENTO EN INVENTARIO                                                                           |
 
-## 2.4 Restricciones Tecnológicas
+## 2.4 RESTRICCIONES TECNOLOGICÁS
+### 2.4.1 INFRAESTRUCTURA
 
-En el desarrollo del sistema nuestra plataforma se sujetará a las siguientes condiciones tecnológicas, alineadas con la plataforma de gestión de inventario:
+| **RESTRICCION**                    | **NOMBRE**         
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[RESTECH001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/39) | SERVIDORES                                                                             |
+|[RESTECH002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/40) | BASE DE DATOS                                                                               |
+|[RESTECH003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/41) | ALMACENAMIENTO EN LA NUBE                                                                               |
 
-### 2.4.1 Infraestructura
-- Servidores: El sistema debe ser compatible con servidores Linux (Ubuntu) y Windows Server.
-- Base de Datos: Se utilizará una base de datos relacional (PostgreSQL) para garantizar la integridad y un rendimiento óptimo en la gestión de inventarios.
-- Almacenamiento en la Nube: De ser requerido, la aplicación podrá migrar a un entorno en la nube (AWS, Azure o Google Cloud) para facilitar la escalabilidad y la alta disponibilidad.
+
 
 ### 2.4.2 Tecnologías de Desarrollo
 - Backend: Se implementará en Python 3.x usando el framework Django, aprovechando su robustez, escalabilidad y las prácticas de seguridad incorporadas.
