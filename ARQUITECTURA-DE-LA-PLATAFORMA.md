@@ -20,16 +20,12 @@
 |[RESNEG002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/26) | DISPONIBILIDAD MÍNIMA                                                                                  |
 |[RESNEG003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/27) | ESCALABILIDAD DE USUARIOS                                                                                  |
 |[RESNEG004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/28) | COSTOS DE OPERACIÓN                                                                               |
-|[RESNEG005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/29) | OPTIMIZAR Y AUTOMIZAR LOS PROCESOS DE CONTROL DE INVENTARIO EN EL ALMACÉN                                                                                  |
+|[RESNEG005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/29) | CUMPLIMIENTO NORMATIVO                                                                                  |
 
 
 
 
 ### 2.2 Restricciones de Usuario
-- Facilidad de Uso: La interfaz debe ser intuitiva y permitir que un usuario sin formación técnica realice tareas básicas (registro de productos, actualización de stock, etc.) en pocos pasos.
-- Acceso Multiplataforma: El sistema debe poder utilizarse en navegadores modernos (Chrome, Firefox, Edge) y dispositivos móviles, sin necesidad de instalar software adicional.
-- Roles y Permisos Claros: Cada usuario debe operar dentro de su rol (administrador, empleado, auditor), evitando acciones no autorizadas y manteniendo la coherencia con las historias de usuario relacionadas con gestión de permisos.
-- Retroalimentación Inmediata: Operaciones como registro de productos o notificaciones de stock bajo deben reflejarse de forma clara en la interfaz, reduciendo la curva de aprendizaje.
 
 ### 2.3 Restricciones de Calidad
 - Rendimiento en Operaciones Clave: Las búsquedas de productos y la generación de reportes deben completarse en menos de 3 segundos en condiciones normales, garantizando la eficiencia operativa descrita en las historias de usuario.
