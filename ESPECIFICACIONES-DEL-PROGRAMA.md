@@ -39,3 +39,159 @@
 |RNF015 | INTEGRACIÓN EXTERNA: Las integraciones con sistemas externos, como proveedores de información o servicios logísticos, deben realizarse de forma confiable, utilizando protocolos seguros y garantizando tiempos de respuesta adecuados para que el flujo de información y operaciones en el inventario no se vea afectado.                                                                                  |
 |RNF016 | GENERACIÓN DE REPORTE DE PRODUCTOS: La creación y descarga de reportes (PDF/Excel) debe realizarse sin afectar el rendimiento general del sistema.                                                                                   |
 |RNF017 | EXPERIENCIA DE USUARIO: Deben mostrarse mensajes claros y retroalimentación visual inmediata, manteniendo una navegación fluida y comprensible.                                                                                  |
+**ESCENARIOS DE CALIDAD**
+**ESCENARIO 1: RENDIMIENTO EN BÚSQUEDA
+                                                                                                                                              |
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que realiza una búsqueda de productos (por nombre, código o categoría).                                                                                  |
+|ESTIMULO| Se inicia una búsqueda de productos con datos cargados en la base (ej. 10,000 registros).                                                                                  |
+|ARTEFACTO| Módulo de búsqueda en el frontend y la API de consulta al backend.                                                                                 |
+|AMBIENTE| Entorno de producción con carga normal de usuarios.                                                                                  |
+|RESPUESTA| El sistema retorna los resultados de la búsqueda en menos de 2 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de respuesta < 2 segundos en condiciones normales.                                                                                 |
+
+ESCENARIO 2: CARGA DE LISTAS
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
+|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                 |
+|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
+|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
+|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |
+
+ESCENARIO 3: CARGA DE LISTAS
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
+|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                 |
+|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
+|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
+|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |
+
+ESCENARIO 4: CARGA DE LISTAS
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
+|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                 |
+|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
+|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
+|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |
+
+
+ESCENARIO 5: CARGA DE LISTAS
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
+|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                 |
+|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
+|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
+|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |
+
+ESCENARIO 6: CARGA DE LISTAS
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
+|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                 |
+|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
+|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
+|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |
+
+
+ESCENARIO 7: CARGA DE LISTAS
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
+|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                 |
+|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
+|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
+|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |
+
+ESCENARIO 8: CARGA DE LISTAS
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
+|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                 |
+|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
+|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
+|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |
+
+ESCENARIO 9: CARGA DE LISTAS
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
+|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                 |
+|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
+|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
+|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |
+
+ESCENARIO 10: CARGA DE LISTAS
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
+|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                 |
+|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
+|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
+|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |
+
+ESCENARIO 11: CARGA DE LISTAS
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
+|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                 |
+|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
+|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
+|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |
+
+ESCENARIO 13: CARGA DE LISTAS
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
+|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                 |
+|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
+|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
+|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |
+
+ESCENARIO 14: CARGA DE LISTAS
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
+|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                 |
+|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
+|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
+|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |
+
+ESCENARIO 15: CARGA DE LISTAS
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
+|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                 |
+|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
+|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
+|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |
+
+ESCENARIO 16: CARGA DE LISTAS
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
+|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                 |
+|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
+|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
+|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |
+
+ESCENARIO 17: CARGA DE LISTAS
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
+|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                 |
+|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
+|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
+|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |
+
+ESCENARIO 2: CARGA DE LISTAS
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
+|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                 |
+|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
+|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
+|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |
