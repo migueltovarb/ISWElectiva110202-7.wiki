@@ -23,5 +23,5 @@
 |[HU017](https://github.com/migueltovarb/ISWElectiva110202-7/issues/18) | GENERACIÓN DE ÓRDENES DE COMPRA AUTOMÁTICAS                                                                                                                    |
 
 # CALCULOVELOCIDAD
-|[CALCULOVELOCIDADEQUIPO](https://github.com/migueltovarb/ISWElectiva110202-7/issues/18)
+|[CALCULOVELOCIDADEQUIPO](https://github.com/migueltovarb/ISWElectiva110202-7/issues/54)
 |
