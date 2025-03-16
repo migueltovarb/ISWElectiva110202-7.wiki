@@ -54,9 +54,9 @@
 ### 2.4.2 Tecnologías de Desarrollo
 | **RESTRICCION**                    | **NOMBRE**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[RESTECH004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/42) | SERVIDORES                                                                             |
-|[RESTECH005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/43) | BASE DE DATOS                                                                               |
-|[RESTECH006](https://github.com/migueltovarb/ISWElectiva110202-7/issues/44) | ALMACENAMIENTO EN LA NUBE                                                                               |
+|[RESTECH004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/42) | BACKEND                                                                            |
+|[RESTECH005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/43) | FRONTEND                                                                              |
+|[RESTECH006](https://github.com/migueltovarb/ISWElectiva110202-7/issues/44) | API REST                                                                               |
 
 ### 2.4.2 Seguridad
 - Autenticación: Se implementará un sistema seguro de autenticación (por ejemplo, basado en tokens o sesiones cifradas) para salvaguardar el acceso.
