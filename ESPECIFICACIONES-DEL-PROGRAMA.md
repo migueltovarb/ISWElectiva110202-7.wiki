@@ -1,4 +1,4 @@
-**REQUISITOS FUNCIONALES**
+* **REQUISITOS FUNCIONALES**
 | **REQUISITO**                   | **NOMBRE**                                                                                                                                                 |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |RF001 | REGISTRO DE PRODUCTOS: El sistema debe permitir registrar productos ingresando los campos: nombre, código único, categoría, cantidad y precio.                                                                                   |
@@ -19,7 +19,7 @@
 |RF016 | GESTION DE TRANSFERENCIAS DE INVENTARIO: El sistema debe permitir registrar transferencias de productos entre almacenes, generando un historial con detalles (fecha, hora, producto, cantidad, almacén de origen y destino, usuario), validando que la cantidad transferida no exceda el stock disponible, y permitiendo la edición o cancelación de transferencias en caso de error.                                                                                   |
 |RF017 | GENERACIÓN DE ORDENES DE COMPRAS AUTOMATICAS: El sistema debe generar automáticamente órdenes de compra cuando el stock de un producto alcance un nivel mínimo, permitiendo revisar y ajustar la orden antes de su envío, y registrando la acción en un historial.                                                                                   |
 
-**REQUISITOS NO FUNCIONALES**
+* **REQUISITOS NO FUNCIONALES**
 | **REQUISITO**                   | **NOMBRE**                                                                                                                                                 |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |RFN001 | RENDIMIENTO EN BUSQUEDA: La búsqueda de productos debe completarse en menos de 2 segundos en condiciones normales de operación.                                                                                   |
@@ -39,7 +39,7 @@
 |RNF015 | INTEGRACIÓN EXTERNA: Las integraciones con sistemas externos, como proveedores de información o servicios logísticos, deben realizarse de forma confiable, utilizando protocolos seguros y garantizando tiempos de respuesta adecuados para que el flujo de información y operaciones en el inventario no se vea afectado.                                                                                  |
 |RNF016 | GENERACIÓN DE REPORTE DE PRODUCTOS: La creación y descarga de reportes (PDF/Excel) debe realizarse sin afectar el rendimiento general del sistema.                                                                                   |
 |RNF017 | EXPERIENCIA DE USUARIO: Deben mostrarse mensajes claros y retroalimentación visual inmediata, manteniendo una navegación fluida y comprensible.                                                                                  |
-**ESCENARIOS DE CALIDAD**
+* **ESCENARIOS DE CALIDAD**
 **ESCENARIO 1: RENDIMIENTO EN BÚSQUEDA**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
