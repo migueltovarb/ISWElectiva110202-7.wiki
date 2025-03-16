@@ -21,3 +21,10 @@
 |[HU015](https://github.com/migueltovarb/ISWElectiva110202-7/issues/15) | ELIMINACIÓN DE PRODUCTOS                                                                                                                  |
 |[HU016](https://github.com/migueltovarb/ISWElectiva110202-7/issues/17) | GESTIÓN DE DEVOLUCIÓN POR CLIENTES                                                                                                                    |
 |[HU017](https://github.com/migueltovarb/ISWElectiva110202-7/issues/18) | GENERACIÓN DE ÓRDENES DE COMPRA AUTOMÁTICAS                                                                                                                    |
+
+# ESTIMACIÓNHUBASE
+|[ESTIMACIÓNHUBASE](https://github.com/migueltovarb/ISWElectiva110202-7/issues/18) | GENERACIÓN DE ÓRDENES DE COMPRA AUTOMÁTICAS                                                                                                                    |
+# VELOCIDADEQUIPO
+|[VELOCIDADEQUIPO](https://github.com/migueltovarb/ISWElectiva110202-7/issues/18) | GENERACIÓN DE ÓRDENES DE COMPRA AUTOMÁTICAS                                                                                                                    |
+# STORIES
+|[STORIES](https://github.com/migueltovarb/ISWElectiva110202-7/issues/18) | GENERACIÓN DE ÓRDENES DE COMPRA AUTOMÁTICAS                                                                                                                    |
