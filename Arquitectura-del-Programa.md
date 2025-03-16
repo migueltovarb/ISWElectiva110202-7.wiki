@@ -1,21 +1,28 @@
 # ARQUITECTURA DEL PROGRAMA
 # 1. Objetivos de Negocio
 
-* Optimización de la Inversión Inicial y de Mantenimiento:
-  Garantizar que los recursos asignados para el desarrollo, implementación y mantenimiento del sistema de gestión de inventario se utilicen de manera eficiente, buscando un equilibrio entre funcionalidad y costo para obtener un retorno de inversión favorable.
+El Objetivo Principal de la plataforma de gestión de inventario de almacén es optimizar y automatizar los procesos de control de inventario en el almacén para reducir costos, minimizar errores operativos y brindar información precisa que facilite la toma de decisiones estratégicas.
 
-* Reducción de Pérdidas y Errores Operativos:
-  Minimizar los costos asociados a errores en la gestión del inventario—como pérdidas por productos obsoletos, devoluciones mal registradas o movimientos incorrectos—al implementar controles robustos y alertas en tiempo real que permitan actuar de manera preventiva.
+- **Optimización de la Inversión Inicial y de Mantenimiento:**  
+  Garantizar que los recursos asignados para el desarrollo y mantenimiento del sistema de inventario se utilicen de manera eficiente, equilibrando funcionalidad y costo, a fin de lograr un retorno de inversión favorable.
 
-* Eficiencia en el Uso de Recursos:
-  Implementar procesos y automatizaciones que optimicen la asignación y uso de recursos (por ejemplo, reducción de tiempo invertido en tareas manuales y disminución de la dependencia de intervenciones humanas), lo que se traduce en una reducción de los costos operativos y una mejora en la productividad.
+- **Reducción de Pérdidas y Errores Operativos:**  
+  Disminuir los costos asociados a errores en la gestión del inventario (por ejemplo, productos obsoletos, devoluciones mal registradas o movimientos incorrectos) mediante controles y alertas en tiempo real que permitan acciones preventivas.
 
-* Escalabilidad sin Incremento Excesivo de Costos:
-  Diseñar la solución de forma modular y escalable, de modo que la plataforma pueda crecer y adaptarse a las necesidades del negocio sin generar costos desproporcionados en infraestructura o mantenimiento, asegurando una evolución financiera sostenible a largo plazo.
+- **Eficiencia en el Uso de Recursos:**  
+  Implementar procesos y automatizaciones que optimicen la asignación de recursos (reduciendo tareas manuales y la dependencia de intervenciones humanas), lo cual se traduce en menores costos operativos y mayor productividad.
 
-* Mejora en la Toma de Decisiones Financieras:
-  A través de reportes precisos y en tiempo real, facilitar el análisis del estado del inventario y las operaciones, lo que permite identificar oportunidades para negociar mejores condiciones de compra, optimizar el reabastecimiento y reducir el costo total de propiedad del sistema.1. Incrementar la base de clientes en un 15%
+- **Escalabilidad sin Incremento Excesivo de Costos:**  
+  Diseñar una solución modular y escalable, de modo que la plataforma pueda crecer con las necesidades del negocio sin generar costos desproporcionados en infraestructura o mantenimiento, asegurando una evolución financiera sostenible.
+
+- **Mejora en la Toma de Decisiones Financieras:**  
+  Proporcionar reportes precisos y en tiempo real sobre el estado del inventario y las operaciones, facilitando la identificación de oportunidades para negociar mejores condiciones de compra, optimizar el reabastecimiento y reducir el costo total de propiedad del sistema.
+
+---
+
 ## 2. Restricciones
+*(Sección destinada a detallar las restricciones de negocio y tecnológicas que rigen el proyecto.)*
+
 
 El desarrollo del sistema se sujetará a las siguientes restricciones:
 
