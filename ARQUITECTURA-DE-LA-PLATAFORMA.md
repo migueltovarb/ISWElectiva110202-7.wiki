@@ -27,18 +27,18 @@
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[RESTU001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/30) | FACILIDAD DE USO                                                                               |
 |[RESTU002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/31) | ACCESO MULTIPLATAFORMA                                                                               |
-|[RESTU003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/32) | ESCALABILIDAD DE USUARIOS                                                                                  |
-|[RESTU004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/33) | COSTOS DE OPERACIÓN                                                                               |
+|[RESTU003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/32) | ROLES Y PERMISOS CLAROS                                                                                 |
+|[RESTU004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/33) | RETROALIMENTACIÓN INMEDIATA                                                                             |
 
 
 ### 2.3 RESTRICCIONES DE CALIDAD
 | **RESTRICCION**                    | **NOMBRE**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[RESCAL001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/34) | RENDIMIENTO EN OPERACIONES CLAVE                                                                             |
-|[RESCAL002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/35) | DISPONIBILIDAD MÍNIMA                                                                                  |
-|[RESCAL003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/36) | ESCALABILIDAD DE USUARIOS                                                                                  |
-|[RESCAL004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/37) | COSTOS DE OPERACIÓN                                                                               |
-|[RESCAL005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/38) | COSTOS DE OPERACIÓN                                                                               |
+|[RESCAL002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/35) | ACTUALIZACIÓN EN TIEMPO REAL                                                                                |
+|[RESCAL003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/36) | SEGURIDAD DE LA INFORMACIÓN                                                                                 |
+|[RESCAL004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/37) | MANTENIBILLIDAD                                                                              |
+|[RESCAL005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/38) | SOPORTE DE CRECIMIENTO EN INVENTARIO                                                                           |
 
 ## 2.4 Restricciones Tecnológicas
 
