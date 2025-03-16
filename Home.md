@@ -4,20 +4,20 @@
 
 | **HISTORIA DE USUARIO**                    | **NOMBRE**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[HU001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/2)   | REGISTRO DE PRODUCTOS                                                                                     |
-|[HU002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/3)    | ACTUALIZACIÓN DE STOCK                                                                                                                   |
-|[HU003](#hu001)    | HU001                                                                                                                      |
-|[HU004](#hu001)    | HU001                                                                                                                      |
-|[HU005](#hu001)    | HU001                                                                                                                      |
-|[HU006](#hu001)    | HU001                                                                                                                      |
-|[HU007](#hu001)    | HU001                                                                                                                      |
-|[HU008](#hu001)    | HU001                                                                                                                      |
-|[HU009](#hu001)    | HU001                                                                                                                      |
-|[HU010](#hu001)    | HU001                                                                                                                      |
-|[HU011](#hu001)    | HU001                                                                                                                      |
-|[HU012](#hu001)    | HU001                                                                                                                      |
-|[HU013](#hu001)    | HU001                                                                                                                      |
-|[HU014](#hu001)    | HU001                                                                                                                      |
-|[HU015](#hu001)    | HU001                                                                                                                      |
-|[HU016](#hu001)    | HU001                                                                                                                      |
-|[HU017](#hu001)    | HU001                                                                                                                      |
+|[HU001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/2) | REGISTRO DE PRODUCTOS                                                                                     |
+|[HU002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/3) | ACTUALIZACIÓN DE STOCK                                                                                                                   |
+|[HU003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/4) | HU001                                                                                                                      |
+|[HU004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/5) | HU001                                                                                                                      |
+|[HU005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/6)    | HU001                                                                                                                      |
+|[HU006](https://github.com/migueltovarb/ISWElectiva110202-7/issues/7)    | HU001                                                                                                                      |
+|[HU007](https://github.com/migueltovarb/ISWElectiva110202-7/issues/8)    | HU001                                                                                                                      |
+|[HU008](https://github.com/migueltovarb/ISWElectiva110202-7/issues/9)    | HU001                                                                                                                      |
+|[HU009](https://github.com/migueltovarb/ISWElectiva110202-7/issues/10)    | HU001                                                                                                                      |
+|[HU010](https://github.com/migueltovarb/ISWElectiva110202-7/issues/11)    | HU001                                                                                                                      |
+|[HU011](https://github.com/migueltovarb/ISWElectiva110202-7/issues/12)    | HU001                                                                                                                      |
+|[HU012](https://github.com/migueltovarb/ISWElectiva110202-7/issues/13)    | HU001                                                                                                                      |
+|[HU013](https://github.com/migueltovarb/ISWElectiva110202-7/issues/14)    | HU001                                                                                                                      |
+|[HU014](https://github.com/migueltovarb/ISWElectiva110202-7/issues/15)    | HU001                                                                                                                      |
+|[HU015](https://github.com/migueltovarb/ISWElectiva110202-7/issues/16)    | HU001                                                                                                                      |
+|[HU016](https://github.com/migueltovarb/ISWElectiva110202-7/issues/17)    | HU001                                                                                                                      |
+|[HU017](https://github.com/migueltovarb/ISWElectiva110202-7/issues/18)    | HU001                                                                                                                      |
