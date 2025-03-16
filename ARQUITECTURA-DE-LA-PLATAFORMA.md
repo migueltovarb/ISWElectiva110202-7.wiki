@@ -52,9 +52,11 @@
 
 
 ### 2.4.2 Tecnologías de Desarrollo
-- Backend: Se implementará en Python 3.x usando el framework Django, aprovechando su robustez, escalabilidad y las prácticas de seguridad incorporadas.
-- Frontend: Se utilizará React para construir una interfaz de usuario dinámica, responsiva y fácil de mantener.
-- API REST: Se expondrá una API RESTful que permita la integración con otros sistemas (ERP, contabilidad, etc.) y facilite la comunicación con el frontend.
+| **RESTRICCION**                    | **NOMBRE**         
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[RESTECH004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/42) | SERVIDORES                                                                             |
+|[RESTECH005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/43) | BASE DE DATOS                                                                               |
+|[RESTECH006](https://github.com/migueltovarb/ISWElectiva110202-7/issues/44) | ALMACENAMIENTO EN LA NUBE                                                                               |
 
 ### 2.4.2 Seguridad
 - Autenticación: Se implementará un sistema seguro de autenticación (por ejemplo, basado en tokens o sesiones cifradas) para salvaguardar el acceso.
