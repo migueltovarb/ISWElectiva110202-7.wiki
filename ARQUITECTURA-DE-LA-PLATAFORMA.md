@@ -34,7 +34,7 @@
 ### 2.3 RESTRICCIONES DE CALIDAD
 | **RESTRICCION**                    | **NOMBRE**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[RESCAL001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/34) | TIEMPO DE ENTREGA                                                                                |
+|[RESCAL001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/34) | RENDIMIENTO EN OPERACIONES CLAVE                                                                             |
 |[RESCAL002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/35) | DISPONIBILIDAD MÍNIMA                                                                                  |
 |[RESCAL003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/36) | ESCALABILIDAD DE USUARIOS                                                                                  |
 |[RESCAL004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/37) | COSTOS DE OPERACIÓN                                                                               |
