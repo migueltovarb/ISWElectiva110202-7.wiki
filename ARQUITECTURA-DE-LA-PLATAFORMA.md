@@ -17,6 +17,12 @@
 | **RESTRICCION**                    | **NOMBRE**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[RESNEG001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/25) | OPTIMIZAR Y AUTOMIZAR LOS PROCESOS DE CONTROL DE INVENTARIO EN EL ALMACÉN                                                                                  |
+|[RESNEG002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/26) | OPTIMIZAR Y AUTOMIZAR LOS PROCESOS DE CONTROL DE INVENTARIO EN EL ALMACÉN                                                                                  |
+|[RESNEG003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/27) | OPTIMIZAR Y AUTOMIZAR LOS PROCESOS DE CONTROL DE INVENTARIO EN EL ALMACÉN                                                                                  |
+|[RESNEG004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/28) | OPTIMIZAR Y AUTOMIZAR LOS PROCESOS DE CONTROL DE INVENTARIO EN EL ALMACÉN                                                                                  |
+|[RESNEG005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/29) | OPTIMIZAR Y AUTOMIZAR LOS PROCESOS DE CONTROL DE INVENTARIO EN EL ALMACÉN                                                                                  |
+
+
 
 
 ### 2.2 Restricciones de Usuario
