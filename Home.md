@@ -12,7 +12,7 @@
 |[HU006](https://github.com/migueltovarb/ISWElectiva110202-7/issues/7) | BUSQUEDA Y FILTRADO DE PRODUCTOS                                                                                                                      |
 |[HU007](https://github.com/migueltovarb/ISWElectiva110202-7/issues/8) | GENERACIÓN DE REPORTES DE INVENTARIO                                                                                                                      |
 |[HU008](https://github.com/migueltovarb/ISWElectiva110202-7/issues/9) | REGISTRO DE DEVOLUCIONES DE PRODUCTOS                                                                                                                       |
-|[HU009](https://github.com/migueltovarb/ISWElectiva110202-7/issues/10) | HU001                                                                                                                      |
+|[HU009](https://github.com/migueltovarb/ISWElectiva110202-7/issues/10) | CONTROL DE ACCESO POR ROLES                                                                                                                   |
 |[HU010](https://github.com/migueltovarb/ISWElectiva110202-7/issues/11) | GESTION DE USUARIOS Y PERMISOS                                                                                                                      |
 |[HU011](https://github.com/migueltovarb/ISWElectiva110202-7/issues/14) | EDITAR PRODUCTOS                                                                                                                     |
 |[HU012](https://github.com/migueltovarb/ISWElectiva110202-7/issues/12) | CONTROL DE CONSUMO INTERNO                                                                                                                   |
