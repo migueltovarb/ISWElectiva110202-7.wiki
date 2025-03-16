@@ -1,5 +1,5 @@
 # REQUISITOS FUNCIONALES PLATAFORMA DE INVENTARIO DE ALMAMCÉN
-
+## HISTORIAS DE USUARIO
 
 
 | **HISTORIA DE USUARIO**                    | **NOMBRE**                                                                                                                                                       |
