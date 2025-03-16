@@ -6,9 +6,9 @@
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[HU001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/2) | REGISTRO DE PRODUCTOS                                                                                     |
 |[HU002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/3) | ACTUALIZACIÓN DE STOCK                                                                                                                   |
-|[HU003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/4) | HU001                                                                                                                      |
+|[HU003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/4) | NOTIFICACIÓN DE STOCK BAJO                                                                                                                    |
 |[HU004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/5) | HU001                                                                                                                      |
-|[HU005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/6)    | HU001                                                                                                                      |
+|[HU005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/6) | HU001                                                                                                                      |
 |[HU006](https://github.com/migueltovarb/ISWElectiva110202-7/issues/7)    | HU001                                                                                                                      |
 |[HU007](https://github.com/migueltovarb/ISWElectiva110202-7/issues/8)    | HU001                                                                                                                      |
 |[HU008](https://github.com/migueltovarb/ISWElectiva110202-7/issues/9) | HU001                                                                                                                      |
