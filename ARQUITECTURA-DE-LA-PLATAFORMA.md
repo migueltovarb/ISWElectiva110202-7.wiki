@@ -59,10 +59,12 @@
 |[RESTECH006](https://github.com/migueltovarb/ISWElectiva110202-7/issues/44) | API REST                                                                               |
 
 ### 2.4.2 Seguridad
-- Autenticación: Se implementará un sistema seguro de autenticación (por ejemplo, basado en tokens o sesiones cifradas) para salvaguardar el acceso.
-- Cifrado de Datos Sensibles: Toda la información crítica (contraseñas, datos de usuarios) se cifrará tanto en tránsito (HTTPS) como en reposo (AES-256).
-- Protección contra Inyección SQL: Django ORM y las mejores prácticas de validación se emplearán para prevenir inyección de código.
-- Gestión de Sesiones Seguras: Se utilizarán mecanismos para invalidar sesiones de forma segura y protegerse de ataques de sesión.
+| **RESTRICCION**                    | **NOMBRE**         
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[RESTECH007](https://github.com/migueltovarb/ISWElectiva110202-7/issues/45) | AUTENTICACIÓN                                                                            |
+|[RESTECH008](https://github.com/migueltovarb/ISWElectiva110202-7/issues/46) | CIFRADO DE DATOS SENSIBLES                                                                           |
+|[RESTECH009](https://github.com/migueltovarb/ISWElectiva110202-7/issues/47) | PROTECCIÓN CONTRA INYECCIÓN SQL                                                                               |
+|[RESTECH0010](https://github.com/migueltovarb/ISWElectiva110202-7/issues/48) | GESTIÓN DE CONEXIONES SEGURAS                                                                             |
 
 ### 2.4.3 Gestión de Concurrencia
 - Transacciones: El ORM de Django manejará las transacciones para asegurar que múltiples usuarios puedan operar simultáneamente sin generar conflictos en la base de datos.
