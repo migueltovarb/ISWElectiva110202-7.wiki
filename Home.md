@@ -13,10 +13,10 @@
 |[HU007](https://github.com/migueltovarb/ISWElectiva110202-7/issues/8)    | HU001                                                                                                                      |
 |[HU008](https://github.com/migueltovarb/ISWElectiva110202-7/issues/9)    | HU001                                                                                                                      |
 |[HU009](https://github.com/migueltovarb/ISWElectiva110202-7/issues/10)    | HU001                                                                                                                      |
-|[HU010](https://github.com/migueltovarb/ISWElectiva110202-7/issues/11)    | HU001                                                                                                                      |
-|[HU011](https://github.com/migueltovarb/ISWElectiva110202-7/issues/12)    | HU001                                                                                                                      |
-|[HU012](https://github.com/migueltovarb/ISWElectiva110202-7/issues/13)    | HU001                                                                                                                      |
-|[HU013](https://github.com/migueltovarb/ISWElectiva110202-7/issues/14)   | HU001                                                                                                                      |
+|[HU010](https://github.com/migueltovarb/ISWElectiva110202-7/issues/11) | HU001                                                                                                                      |
+|[HU011](https://github.com/migueltovarb/ISWElectiva110202-7/issues/12) | HU001                                                                                                                      |
+|[HU012](https://github.com/migueltovarb/ISWElectiva110202-7/issues/12)    | HU001                                                                                                                      |
+|[HU013](https://github.com/migueltovarb/ISWElectiva110202-7/issues/13)   | HU001                                                                                                                      |
 |[HU014](https://github.com/migueltovarb/ISWElectiva110202-7/issues/16) | GESTIÓN DE PRODUCTOS OBSOLETOS O DESCONTINUADOS                                                                                                                     |
 |[HU015](https://github.com/migueltovarb/ISWElectiva110202-7/issues/15) | ELIMINACIÓN DE PRODUCTOS                                                                                                                  |
 |[HU016](https://github.com/migueltovarb/ISWElectiva110202-7/issues/17) | GESTIÓN DE DEVOLUCIÓN POR CLIENTES                                                                                                                    |
