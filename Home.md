@@ -15,7 +15,7 @@
 |[HU009](https://github.com/migueltovarb/ISWElectiva110202-7/issues/10) | HU001                                                                                                                      |
 |[HU010](https://github.com/migueltovarb/ISWElectiva110202-7/issues/11) | HU001                                                                                                                      |
 |[HU011](https://github.com/migueltovarb/ISWElectiva110202-7/issues/14) | HU001                                                                                                                      |
-|[HU012](https://github.com/migueltovarb/ISWElectiva110202-7/issues/12) | HU001                                                                                                                      |
+|[HU012](https://github.com/migueltovarb/ISWElectiva110202-7/issues/12) | CONTROL DE CONSUMO INTERNO                                                                                                                   |
 |[HU013](https://github.com/migueltovarb/ISWElectiva110202-7/issues/13) | GESTIÓN DE TRANSFERENCIAS DE INVENTARIO                                                                                                                     |
 |[HU014](https://github.com/migueltovarb/ISWElectiva110202-7/issues/16) | GESTIÓN DE PRODUCTOS OBSOLETOS O DESCONTINUADOS                                                                                                                     |
 |[HU015](https://github.com/migueltovarb/ISWElectiva110202-7/issues/15) | ELIMINACIÓN DE PRODUCTOS                                                                                                                  |
