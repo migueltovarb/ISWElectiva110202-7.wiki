@@ -1,5 +1,5 @@
 REQUISITOS FUNCIONALES
-| REQUISITO                   |NOMBRE                                                                                                                                                 |
+| #REQUISITO                   |#NOMBRE                                                                                                                                                 |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |RF001 | REGISTRO DE PRODUCTOS: El sistema debe permitir registrar productos ingresando los campos: nombre, código único, categoría, cantidad y precio.                                                                                   |
 |RF002 | VALIDACIÓN DE CÓDIGO ÚNICO: El sistema debe validar que el código único no se repita, mostrando un mensaje de error si ya existe y una confirmación.                                                                               |
@@ -18,3 +18,5 @@ REQUISITOS FUNCIONALES
 |RF015 | ELIMINACIÓN DE PRODUCTOS: El sistema debe permitir la eliminación de productos, solicitando confirmación antes de proceder, bloqueando la eliminación si existen transacciones asociadas, y ofreciendo una opción de "deshacer" durante un tiempo limitado.                                                                                   |
 |RF016 | GESTION DE TRANSFERENCIAS DE INVENTARIO: El sistema debe permitir registrar transferencias de productos entre almacenes, generando un historial con detalles (fecha, hora, producto, cantidad, almacén de origen y destino, usuario), validando que la cantidad transferida no exceda el stock disponible, y permitiendo la edición o cancelación de transferencias en caso de error.                                                                                   |
 |RF017 | GENERACIÓN DE ORDENES DE COMPRAS AUTOMATICAS: El sistema debe generar automáticamente órdenes de compra cuando el stock de un producto alcance un nivel mínimo, permitiendo revisar y ajustar la orden antes de su envío, y registrando la acción en un historial.                                                                                   |
+
+REQUISITOS NO FUNCIONALES
