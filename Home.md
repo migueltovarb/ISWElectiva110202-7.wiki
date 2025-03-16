@@ -10,7 +10,7 @@
 |[HU004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/5) | REGISTRO DE USUARIOS                                                                                                                     |
 |[HU005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/6) | VISUALIZACIÓN DE MOVIMIENTOS                                                                                                                     |
 |[HU006](https://github.com/migueltovarb/ISWElectiva110202-7/issues/7) | BUSQUEDA Y FILTRADO DE PRODUCTOS                                                                                                                      |
-|[HU007](https://github.com/migueltovarb/ISWElectiva110202-7/issues/8) | HU001                                                                                                                      |
+|[HU007](https://github.com/migueltovarb/ISWElectiva110202-7/issues/8) | GENERACIÓN DE REPORTES DE INVENTARIO                                                                                                                      |
 |[HU008](https://github.com/migueltovarb/ISWElectiva110202-7/issues/9) | HU001                                                                                                                      |
 |[HU009](https://github.com/migueltovarb/ISWElectiva110202-7/issues/10) | HU001                                                                                                                      |
 |[HU010](https://github.com/migueltovarb/ISWElectiva110202-7/issues/11) | GESTION DE USUARIOS Y PERMISOS                                                                                                                      |
