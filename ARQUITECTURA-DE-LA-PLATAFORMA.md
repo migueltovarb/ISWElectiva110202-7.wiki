@@ -3,6 +3,10 @@
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[OBJ001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/19) | OPTIMIZAR Y AUTOMIZAR LOS PROCESOS DE CONTROL DE INVENTARIO EN EL ALMACÉN                                                                                  |
 |[OBJ002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/20) | OPTIMIZACIÓN DE LA INVERSIÓN INICIAL Y DE MANTENIMIENTO                                                                                |
+|[OBJ003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/21) | REDUCCIÓN DE PÉRDIDAS Y ERRORES OPERATIVOS                                                                               |
+|[OBJ004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/22) | EFICIENCIA EN EL USO DE RECURSOS                                                                              |
+|[OBJ005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/23) | ESCALABILIDAD SIN INCREMENTO EXCESIVO DE COSTOS                                                                               |
+|[OBJ002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/24) | MEJORA EN LA TOMA DE DECISIONES FINANCIERAS                                                                        |
 
 ---
 
