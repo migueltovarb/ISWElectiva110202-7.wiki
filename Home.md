@@ -11,9 +11,9 @@
 |[HU005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/6)    | HU001                                                                                                                      |
 |[HU006](https://github.com/migueltovarb/ISWElectiva110202-7/issues/7)    | HU001                                                                                                                      |
 |[HU007](https://github.com/migueltovarb/ISWElectiva110202-7/issues/8)    | HU001                                                                                                                      |
-|[HU008](https://github.com/migueltovarb/ISWElectiva110202-7/issues/9)    | HU001                                                                                                                      |
+|[HU008](https://github.com/migueltovarb/ISWElectiva110202-7/issues/9) | HU001                                                                                                                      |
 |[HU009](https://github.com/migueltovarb/ISWElectiva110202-7/issues/10) | HU001                                                                                                                      |
-|[HU010](https://github.com/migueltovarb/ISWElectiva110202-7/issues/11) | HU001                                                                                                                      |
+|[HU010](https://github.com/migueltovarb/ISWElectiva110202-7/issues/11) | GESTION DE USUARIOS Y PERMISOS                                                                                                                      |
 |[HU011](https://github.com/migueltovarb/ISWElectiva110202-7/issues/14) | EDITAR PRODUCTOS                                                                                                                     |
 |[HU012](https://github.com/migueltovarb/ISWElectiva110202-7/issues/12) | CONTROL DE CONSUMO INTERNO                                                                                                                   |
 |[HU013](https://github.com/migueltovarb/ISWElectiva110202-7/issues/13) | GESTIÓN DE TRANSFERENCIAS DE INVENTARIO                                                                                                                     |
