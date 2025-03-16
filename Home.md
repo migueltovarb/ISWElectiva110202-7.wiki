@@ -23,8 +23,8 @@
 |[HU017](https://github.com/migueltovarb/ISWElectiva110202-7/issues/18) | GENERACIÓN DE ÓRDENES DE COMPRA AUTOMÁTICAS                                                                                                                    |
 
 # ESTIMACIÓNHUBASE
-|[ESTIMACIÓNHUBASE](https://github.com/migueltovarb/ISWElectiva110202-7/issues/18) |
+|[ESTIMACIÓNHUBASE](https://github.com/migueltovarb/ISWElectiva110202-7/issues/18)|
 # VELOCIDADEQUIPO
-|[VELOCIDADEQUIPO](https://github.com/migueltovarb/ISWElectiva110202-7/issues/18) | 
+|[VELOCIDADEQUIPO](https://github.com/migueltovarb/ISWElectiva110202-7/issues/18)| 
 # STORIES
-|[STORIES](https://github.com/migueltovarb/ISWElectiva110202-7/issues/18) | 
+|[STORIES](https://github.com/migueltovarb/ISWElectiva110202-7/issues/18)| 
