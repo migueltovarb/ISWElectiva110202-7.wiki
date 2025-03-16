@@ -26,13 +26,18 @@
 | **RESTRICCION**                    | **NOMBRE**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[RESTU001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/30) | TIEMPO DE ENTREGA                                                                                |
-|[RESTUG002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/31) | DISPONIBILIDAD MÍNIMA                                                                                  |
-|[RESTUG003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/32) | ESCALABILIDAD DE USUARIOS                                                                                  |
-|[RESTUG004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/33) | COSTOS DE OPERACIÓN                                                                               |
+|[RESTU002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/31) | DISPONIBILIDAD MÍNIMA                                                                                  |
+|[RESTU003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/32) | ESCALABILIDAD DE USUARIOS                                                                                  |
+|[RESTU004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/33) | COSTOS DE OPERACIÓN                                                                               |
 
 
 ### 2.3 RESTRICCIONES DE CALIDAD
-
+| **RESTRICCION**                    | **NOMBRE**         
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[RESCAL001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/34) | TIEMPO DE ENTREGA                                                                                |
+|[RESCAL002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/35) | DISPONIBILIDAD MÍNIMA                                                                                  |
+|[RESCAL003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/36) | ESCALABILIDAD DE USUARIOS                                                                                  |
+|[RESCAL004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/37) | COSTOS DE OPERACIÓN                                                                               |
 
 ## 2.4 Restricciones Tecnológicas
 
