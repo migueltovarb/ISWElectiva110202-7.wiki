@@ -51,14 +51,14 @@
 
 
 
-### 2.4.2 Tecnologías de Desarrollo
+### 2.4.2 TECNOLOGÍAS DE DESARROLLO
 | **RESTRICCION**                    | **NOMBRE**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[RESTECH004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/42) | BACKEND                                                                            |
 |[RESTECH005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/43) | FRONTEND                                                                              |
 |[RESTECH006](https://github.com/migueltovarb/ISWElectiva110202-7/issues/44) | API REST                                                                               |
 
-### 2.4.2 Seguridad
+### 2.4.2 SEGURIDAD
 | **RESTRICCION**                    | **NOMBRE**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[RESTECH007](https://github.com/migueltovarb/ISWElectiva110202-7/issues/45) | AUTENTICACIÓN                                                                            |
@@ -66,13 +66,13 @@
 |[RESTECH009](https://github.com/migueltovarb/ISWElectiva110202-7/issues/47) | PROTECCIÓN CONTRA INYECCIÓN SQL                                                                               |
 |[RESTECH010](https://github.com/migueltovarb/ISWElectiva110202-7/issues/48) | GESTIÓN DE CONEXIONES SEGURAS                                                                             |
 
-### 2.4.3 Gestión de Concurrencia
+### 2.4.3 GESTIÓN DE CONCURRENCIA
 | **RESTRICCION**                    | **NOMBRE**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[RESTECH011](https://github.com/migueltovarb/ISWElectiva110202-7/issues/49) | AUTENTICACIÓN                                                                            |
 |[RESTECH012](https://github.com/migueltovarb/ISWElectiva110202-7/issues/50) | CIFRADO DE DATOS SENSIBLES                                                                           |
 
-### 2.4.4 Compatibilidad y Rendimiento en la Interfaz
+### 2.4.4 COMPATIBILIDAD Y RENDIMIENTO EN LA INTERFAZ
 | **RESTRICCION**                    | **NOMBRE**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[RESTECH013](https://github.com/migueltovarb/ISWElectiva110202-7/issues/51) | NAVEGADORES MODERNOS                                                                            |
