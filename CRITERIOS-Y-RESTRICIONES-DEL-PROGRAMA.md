@@ -16,11 +16,11 @@
 
 | **RESTRICCION**                    | **NOMBRE**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[RESNEG001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/25) | TIEMPO DE ENTREGA                                                                                |
-|[RESNEG002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/26) | DISPONIBILIDAD MÍNIMA                                                                                  |
-|[RESNEG003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/27) | ESCALABILIDAD DE USUARIOS                                                                                  |
-|[RESNEG004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/28) | COSTOS DE OPERACIÓN                                                                               |
-|[RESNEG005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/29) | CUMPLIMIENTO NORMATIVO                                                                                  |
+|RESNEG001| Tiempo de Entrega: El sistema debe estar operativo en un plazo máximo definido por la dirección (por ejemplo, 6 meses), alineándose con el plan de lanzamiento establecido.                                                                     |
+|RESNEG002| Disponibilidad Mínima: Se requiere que la plataforma esté disponible al menos el 99.9% del tiempo para garantizar la continuidad de las operaciones de almacén.                                                                           |
+|RESNEG003 | Escalabilidad de Usuarios: Debe soportar un incremento significativo en la cantidad de usuarios (por ejemplo, hasta un 50% más) sin comprometer el rendimiento o requerir rediseños mayores.                                                                                |
+|RESNEG004 | Costos de Operación: El uso de infraestructura (servidores, bases de datos) debe optimizarse para no exceder el presupuesto asignado por la empresa.                                                                              |
+|RESNEG005 | Cumplimiento Normativo: Se deben acatar las políticas internas de seguridad y, de ser aplicable, normativas como ISO 27001 o GDPR, asegurando la protección de datos y la trazabilidad de las operaciones.                                                                                 |
 
 ### 2.2 RESTRICCIONES DE USUARIO
 | **RESTRICCION**                    | **NOMBRE**         
