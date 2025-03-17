@@ -23,61 +23,61 @@
 |RESNEG005 | Cumplimiento Normativo: Se deben acatar las políticas internas de seguridad y, de ser aplicable, normativas como ISO 27001 o GDPR, asegurando la protección de datos y la trazabilidad de las operaciones.                                                                                 |
 
 ### 2.2 RESTRICCIONES DE USUARIO
-| **RESTRICCION**                    | **NOMBRE**         
+| **RESTRICCION**                    | **DESCRIPCION**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[RESTU001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/30) | FACILIDAD DE USO                                                                               |
-|[RESTU002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/31) | ACCESO MULTIPLATAFORMA                                                                               |
-|[RESTU003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/32) | ROLES Y PERMISOS CLAROS                                                                                 |
-|[RESTU004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/33) | RETROALIMENTACIÓN INMEDIATA                                                                             |
+|RESTU001| Facilidad de Uso: La interfaz debe ser intuitiva y permitir que un usuario sin formación técnica realice tareas básicas (registro de productos, actualización de stock, etc.) en pocos pasos.                                                                               |
+|RESTU002| Acceso Multiplataforma: El sistema debe poder utilizarse en navegadores modernos (Chrome, Firefox, Edge) y dispositivos móviles, sin necesidad de instalar software adicional.                                                                               |
+|RESTU003 | Roles y Permisos Claros: Cada usuario debe operar dentro de su rol (administrador, empleado, auditor), evitando acciones no autorizadas y manteniendo la coherencia con las historias de usuario relacionadas con gestión de permisos.                                                                                 |
+|RESTU004 | Retroalimentación Inmediata: Operaciones como registro de productos o notificaciones de stock bajo deben reflejarse de forma clara en la interfaz, reduciendo la curva de aprendizaje.                                                                            |
 
 
 ### 2.3 RESTRICCIONES DE CALIDAD
 | **RESTRICCION**                    | **NOMBRE**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[RESCAL001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/34) | RENDIMIENTO EN OPERACIONES CLAVE                                                                             |
-|[RESCAL002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/35) | ACTUALIZACIÓN EN TIEMPO REAL                                                                                |
-|[RESCAL003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/36) | SEGURIDAD DE LA INFORMACIÓN                                                                                 |
-|[RESCAL004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/37) | MANTENIBILLIDAD                                                                              |
-|[RESCAL005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/38) | SOPORTE DE CRECIMIENTO EN INVENTARIO                                                                           |
+|RESCAL001 | Rendimiento en Operaciones Clave: Las búsquedas de productos y la generación de reportes deben completarse en menos de 3 segundos en condiciones normales, garantizando la eficiencia operativa descrita en las historias de usuario.                                                                            |
+|RESCAL002| Actualización en Tiempo Real: Cambios en el inventario (entradas, salidas, devoluciones) deben verse reflejados al instante para mantener la integridad de la información y cumplir con los requisitos de notificación de stock bajo.                                                                                |
+|RESCAL003 | Seguridad de la Información: Se implementarán prácticas de cifrado de contraseñas, protección contra inyección SQL y manejo seguro de sesiones, en consonancia con las exigencias de confidencialidad y los roles definidos.                                                                          |
+|RESCAL004 | Mantenibilidad: El diseño y la arquitectura deben permitir la incorporación de nuevas funcionalidades (por ejemplo, integración con otros sistemas de almacén) sin interrupciones prolongadas del servicio.                                                                             |
+|RESCAL005 | Soporte de Crecimiento en Inventario: El sistema debe tolerar un aumento sustancial en el número de productos y movimientos (por ejemplo, 30% adicional) sin degradar la experiencia de uso ni el tiempo de respuesta.                                                                           |
 
 ## 2.4 RESTRICCIONES TECNOLOGICÁS
 ### 2.4.1 INFRAESTRUCTURA
 
-| **RESTRICCION**                    | **NOMBRE**         
+| **RESTRICCION**                    | **DESCRIPCION**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[RESTECH001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/39) | SERVIDORES                                                                             |
-|[RESTECH002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/40) | BASE DE DATOS                                                                               |
-|[RESTECH003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/41) | ALMACENAMIENTO EN LA NUBE                                                                               |
+|RESTECH001 | Servidores: El sistema debe ser compatible con servidores Linux (Ubuntu) y Windows Server.|
+|RESTECH002 | Base de Datos: Se utilizará una base de datos relacional (PostgreSQL) para garantizar la integridad y un rendimiento óptimo en la gestión de inventarios.                                                                            |
+|RESTECH003 | Almacenamiento en la Nube: De ser requerido, la aplicación podrá migrar a un entorno en la nube (AWS, Azure o Google Cloud) para facilitar la escalabilidad y la alta disponibilidad.                                                                               |
 
 
 
 ### 2.4.2 TECNOLOGÍAS DE DESARROLLO
-| **RESTRICCION**                    | **NOMBRE**         
+| **RESTRICCION**                    | **DESCRIPCION**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[RESTECH004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/42) | BACKEND                                                                            |
-|[RESTECH005](https://github.com/migueltovarb/ISWElectiva110202-7/issues/43) | FRONTEND                                                                              |
-|[RESTECH006](https://github.com/migueltovarb/ISWElectiva110202-7/issues/44) | API REST                                                                               |
+|RESTECH004| Backend: Se implementará en Python 3.13 usando el framework Django, aprovechando su robustez, escalabilidad y las prácticas de seguridad incorporadas.                                                                          |
+|RESTECH005 | Frontend: Se utilizará React para construir una interfaz de usuario dinámica, responsiva y fácil de mantener.                                                                              |
+|RESTECH006 | API REST: Se expondrá una API RESTful que permita la integración con otros sistemas (ERP, contabilidad, etc.) y facilite la comunicación con el frontend.                                                                              |
 
 ### 2.4.2 SEGURIDAD
-| **RESTRICCION**                    | **NOMBRE**         
+| **RESTRICCION**                    | **DESCRIPCION**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[RESTECH007](https://github.com/migueltovarb/ISWElectiva110202-7/issues/45) | AUTENTICACIÓN                                                                            |
-|[RESTECH008](https://github.com/migueltovarb/ISWElectiva110202-7/issues/46) | CIFRADO DE DATOS SENSIBLES                                                                           |
-|[RESTECH009](https://github.com/migueltovarb/ISWElectiva110202-7/issues/47) | PROTECCIÓN CONTRA INYECCIÓN SQL                                                                               |
-|[RESTECH010](https://github.com/migueltovarb/ISWElectiva110202-7/issues/48) | GESTIÓN DE CONEXIONES SEGURAS                                                                             |
+|RESTECH007 | Autenticación: Se implementará un sistema seguro de autenticación (por ejemplo, basado en tokens o sesiones cifradas) para salvaguardar el acceso.                                                                            |
+|RESTECH008| Cifrado de Datos Sensibles: Toda la información crítica (contraseñas, datos de usuarios) se cifrará tanto en tránsito (HTTPS) como en reposo (AES-256).                                                                           |
+|RESTECH009 | Protección contra Inyección SQL: Django ORM y las mejores prácticas de validación se emplearán para prevenir inyección de código.                                                                               |
+|RESTECH010| Gestión de Sesiones Seguras: Se utilizarán mecanismos para invalidar sesiones de forma segura y protegerse de ataques de sesión.                                                                             |
 
 ### 2.4.3 GESTIÓN DE CONCURRENCIA
-| **RESTRICCION**                    | **NOMBRE**         
+| **RESTRICCION**                    | **DESCRIPCION**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[RESTECH011](https://github.com/migueltovarb/ISWElectiva110202-7/issues/49) | AUTENTICACIÓN                                                                            |
-|[RESTECH012](https://github.com/migueltovarb/ISWElectiva110202-7/issues/50) | CIFRADO DE DATOS SENSIBLES                                                                           |
+|RESTECH011 | Transacciones: El ORM de Django manejará las transacciones para asegurar que múltiples usuarios puedan operar simultáneamente sin generar conflictos en la base de datos.                                                                           |
+|RESTECH012 | Bloqueos y Consistencia: Cuando se realicen operaciones críticas (como actualización de stock), se garantizará la consistencia de los datos.                                                                           |
 
 ### 2.4.4 COMPATIBILIDAD Y RENDIMIENTO EN LA INTERFAZ
-| **RESTRICCION**                    | **NOMBRE**         
+| **RESTRICCION**                    | **DESCRIPCION**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[RESTECH013](https://github.com/migueltovarb/ISWElectiva110202-7/issues/51) | NAVEGADORES MODERNOS                                                                            |
-|[RESTECH014](https://github.com/migueltovarb/ISWElectiva110202-7/issues/52) | TIEMPOS DE RESPUESTA                                                                             |
-|[RESTECH015](https://github.com/migueltovarb/ISWElectiva110202-7/issues/53) | DISEÑO RESPONSIVO                                                                              |
+|RESTECH013 | Navegadores Modernos: La aplicación React será compatible con Chrome, Firefox y Edge en sus versiones más recientes.                                                                         |
+|RESTECH014 | Tiempos de Respuesta: Las búsquedas de inventario deberán completarse en menos de 2 segundos para mantener la eficiencia operativa.                                                                            |
+|RESTECH015 | Diseño Responsivo: La interfaz se adaptará a distintos tamaños de pantalla (desktop, tablet, móvil) sin sacrificar usabilidad.                                                                              |
 
 
 
