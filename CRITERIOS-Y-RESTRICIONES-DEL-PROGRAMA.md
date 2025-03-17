@@ -1,7 +1,7 @@
 ## 1. OBJETIVOS DE NEGOCIO
-| **OBJETIVO**                    | **NOMBRE**         
+| **OBJETIVO**                    | **NOMBRE**             | **DESCRIPCIÓN**  
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[OBJN001](https://github.com/migueltovarb/ISWElectiva110202-7/issues/19) | OPTIMIZAR Y AUTOMIZAR LOS PROCESOS DE CONTROL DE INVENTARIO EN EL ALMACÉN                                                                                  |
+|OBJN001 | OPTIMIZAR Y AUTOMIZAR LOS PROCESOS DE CONTROL DE INVENTARIO EN EL ALMACÉN                                                                                  |
 |[OBJN002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/20) | OPTIMIZACIÓN DE LA INVERSIÓN INICIAL Y DE MANTENIMIENTO                                                                                |
 |[OBJN003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/21) | REDUCCIÓN DE PÉRDIDAS Y ERRORES OPERATIVOS                                                                               |
 |[OBJN004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/22) | EFICIENCIA EN EL USO DE RECURSOS                                                                              |
