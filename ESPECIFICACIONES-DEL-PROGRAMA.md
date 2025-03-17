@@ -65,20 +65,20 @@
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Usuario que ingresa credenciales en el formulario de inicio de sesión.                                                                                  |
-|ESTIMULO| Solicitud de autenticación para acceder a las funcionalidades del sistema.                                                                                 |
-|ARTEFACTO| Módulo de autenticación (sesiones cifradas, validación de credenciales).                                                                                 |
+|FUENTE | Usuario nuevo sin experiencia técnica.                                                                                  |
+|ESTIMULO| Intenta registrar un producto mediante el formulario de la plataforma.                                                                                |
+|ARTEFACTO| Interfaz de usuario (desarrollada en React).                                                                                 |
 |AMBIENTE| Producción, con conexión HTTPS y usuarios legítimos.                                                                                  |
-|RESPUESTA| El sistema valida credenciales y otorga acceso seguro en menos de 2 segundos, bloqueando intentos no válidos.                                                                               |
-|MEDIDA DE RESPUESTA| Tasa de errores de autenticación mínima y tiempo de respuesta < 2 segundos.                                                                                |       
+|RESPUESTA| El usuario completa el registro en menos de 3 minutos, recibiendo mensajes claros en caso de error.                                                                               |
+|MEDIDA DE RESPUESTA| Tiempo promedio de registro < 3 minutos y alta satisfacción del usuario.                                                                               |       
 
 **ESCENARIO 5: MANTENIBILIDAD Y ESCALABILIDAD**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Usuarios que acceden al sistema en horarios críticos (ej. horario laboral).                                                                                  |
-|ESTIMULO| Solicitudes normales de registro, consulta y actualizaciones durante todo el día.                                                                                 |
-|ARTEFACTO| Infraestructura de servidores (app y base de datos).                                                                                 |
-|AMBIENTE| Producción con carga promedio o alta.                                                                                 |
-|RESPUESTA| El sistema se mantiene disponible sin interrupciones.                                                                               |
-|MEDIDA DE RESPUESTA| Disponibilidad ≥ 99.5% en el período de monitoreo.                                                                                |                                                                       |                           |
+|FUENTE | Aumento del 30% en la cantidad de productos y transacciones.                                                                                  |
+|ESTIMULO| Se simula un incremento en la carga de datos en el sistema.                                                                                 |
+|ARTEFACTO| Arquitectura modular y base de datos PostgreSQL.                                                                                |
+|AMBIENTE| Entorno de pruebas con alta carga simulada.                                                                                 |
+|RESPUESTA| El sistema responde sin degradar significativamente los tiempos de respuesta y el uso de recursos se mantiene dentro de los límites aceptables.                                                                               |
+|MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               |                                                                       |                           |
