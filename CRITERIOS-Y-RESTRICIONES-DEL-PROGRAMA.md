@@ -1,7 +1,7 @@
 ## 1. OBJETIVOS DE NEGOCIO
-| **OBJETIVO**                    | **NOMBRE**                                        | **DESCRIPCIÓN**                    |
+| **OBJETIVO**                    | **DESCRIPCIÓN**                                      
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|OBJN001 | OPTIMIZAR Y AUTOMIZAR LOS PROCESOS DE CONTROL DE INVENTARIO EN EL ALMACÉN                                                                                  |
+|OBJN001 | El Objetivo Principal de nuestra plataforma de gestión de inventario de almacén es optimizar y automatizar los procesos de control de inventario en el almacén para reducir costos, minimizar errores operativos y brindar información precisa que facilite la toma de decisiones estratégicas.                                                                                |
 |[OBJN002](https://github.com/migueltovarb/ISWElectiva110202-7/issues/20) | OPTIMIZACIÓN DE LA INVERSIÓN INICIAL Y DE MANTENIMIENTO                                                                                |
 |[OBJN003](https://github.com/migueltovarb/ISWElectiva110202-7/issues/21) | REDUCCIÓN DE PÉRDIDAS Y ERRORES OPERATIVOS                                                                               |
 |[OBJN004](https://github.com/migueltovarb/ISWElectiva110202-7/issues/22) | EFICIENCIA EN EL USO DE RECURSOS                                                                              |
