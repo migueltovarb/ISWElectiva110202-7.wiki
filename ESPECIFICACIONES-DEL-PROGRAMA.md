@@ -39,6 +39,8 @@
 |AMBIENTE| Entorno de producción en condiciones normales.                                                                                 |
 |RESPUESTA| Los resultados se muestran en menos de 2 segundos.                                                                                  |
 |MEDIDA DE RESPUESTA| Tiempo de respuesta < 2 segundos.                                                                                |                                                                         |
+
+
 **ESCENARIO 2: DISPONIBILIDAD**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
