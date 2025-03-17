@@ -43,23 +43,23 @@
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
-|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                 |
-|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
-|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
-|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
-|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |                                                                         |
+|FUENTE | Usuarios que operan en horarios pico.                                                                                  |
+|ESTIMULO| Se realizan operaciones simultáneas de registro, actualización y consulta de productos.                                                                                |
+|ARTEFACTO| Servidores y base de datos del sistema.                                                                                 |
+|AMBIENTE| Entorno de producción con carga normal a alta.                                                                                  |
+|RESPUESTA| El sistema permanece operativo al menos el 99.5% del tiempo.                                                                                  |
+|MEDIDA DE RESPUESTA| Uptime ≥ 99.5%.                                                                                |                                                                         |
 
 **ESCENARIO 3: SEGURIDAD Y AUTENTICACION**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Múltiples usuarios (hasta 50) realizando operaciones (registro, edición, consultas) al mismo tiempo.                                                                                  |
-|ESTIMULO| Se producen varias transacciones simultáneas en la base de datos (por ejemplo, actualizaciones de stock).                                                                                 |
-|ARTEFACTO| Módulo de concurrencia (ORM, transacciones) y capa de negocio.                                                                                 |
-|AMBIENTE| Producción con carga pico.                                                                                  |
-|RESPUESTA| El sistema procesa las operaciones sin bloqueos prolongados ni errores de concurrencia.                                                                                  |
-|MEDIDA DE RESPUESTA| Latencia promedio se mantiene estable y sin conflictos en la base de datos.                                                                                |                                                                         |
+|FUENTE | Usuario que intenta iniciar sesión.                                                                                  |
+|ESTIMULO| Se envían credenciales a través de una conexión segura.                                                                                 |
+|ARTEFACTO| Módulo de autenticación y gestión de sesiones.                                                                                |
+|AMBIENTE| Entorno de producción con HTTPS activado.                                                                                  |
+|RESPUESTA| El sistema valida las credenciales de forma segura y concede acceso en menos de 2 segundos; en caso de error, muestra un mensaje adecuado.                                                                                 |
+|MEDIDA DE RESPUESTA| Tiempo de autenticación < 2 segundos y sin incidentes de seguridad.                                                                                |                                                                         |
 
 **ESCENARIO 4: USABILIDAD**
 
