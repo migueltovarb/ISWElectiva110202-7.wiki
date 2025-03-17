@@ -22,6 +22,5 @@
 |[HU016](https://github.com/migueltovarb/ISWElectiva110202-7/issues/17) | GESTIÓN DE DEVOLUCIÓN POR CLIENTES                                                                                                                    |
 |[HU017](https://github.com/migueltovarb/ISWElectiva110202-7/issues/18) | GENERACIÓN DE ÓRDENES DE COMPRA AUTOMÁTICAS                                                                                                                    |
 
-# CALCULOVELOCIDAD
-|[CALCULOVELOCIDADEQUIPO](https://github.com/migueltovarb/ISWElectiva110202-7/issues/54)
-|
+
+
