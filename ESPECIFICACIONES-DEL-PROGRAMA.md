@@ -22,7 +22,7 @@
 # **REQUISITOS NO FUNCIONALES**
 | **REQUISITO**                   | **NOMBRE**                                                                                                                                                 |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|RFN001 | RENDIMIENTO EN BUSQUEDA: La búsqueda de productos debe completarse en menos de 2 segundos en condiciones normales de operación.                                                                                   |
+|RFN001 | RENDIMIENTO EN BUSQUEDA: La búsqueda de productos y la generación de reportes deben completarse en menos de 2 segundos en condiciones normales de operación.Con esto se garantiza una respuesta ágil al usuario y eficiencia en las operaciones diarias.                                                                                   |
 |RNF002 | RENDIMIENTO EN CARGAS DE LISTAS: La carga de listas (por ejemplo, proveedores con más de 500 registros) no debe superar los 3 segundos.                                                                               |
 |RNF003 | OPERACIONES SIMULTANEAS: El sistema debe procesar operaciones concurrentes sin afectar significativamente la velocidad de respuesta.                                                                                   |
 |RNF004 | SEGURIDAD EN LA AUTENTICACION: La autenticación de usuarios debe realizarse mediante conexiones seguras (HTTPS) y el almacenamiento de contraseñas debe utilizar cifrado adecuado.                                                                                  |
