@@ -24,9 +24,6 @@
 |[HU017](https://github.com/migueltovarb/ISWElectiva110202-7/issues/18) | GENERACIÓN DE ÓRDENES DE COMPRA AUTOMÁTICAS                                                                                                                    |
 
 
-**CALCULO VELOCIDAD**
 
-
-[Calculo velocidad.xlsx](https://github.com/user-attachments/files/19278057/Calculo.velocidad.xlsx)
 
 
