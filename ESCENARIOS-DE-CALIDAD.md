@@ -1,5 +1,5 @@
 # **ESCENARIOS DE CALIDAD**
-**ESCENARIO 1: RENDIMIENTO EN BÚSQUEDA** - HU006
+**ESCENARIO 1: RENDIMIENTO EN BÚSQUEDA** - **HU006**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -10,8 +10,29 @@
 |RESPUESTA| Los resultados se muestran en menos de 2 segundos.                                                                                  |
 |MEDIDA DE RESPUESTA| Tiempo de respuesta < 2 segundos.                                                                                |                                                                         |
 
+**ESCENARIO 2: CARGA DE LISTAS** - **HU006 & HU007**
 
-**ESCENARIO 2: DISPONIBILIDAD**
+| **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que solicita la lista completa de proveedores o productos masivos.                                                                                  |
+|ESTIMULO| Se consulta una tabla con más de 500 registros en la base de datos.                                                                                |
+|ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
+|AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
+|RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |                                                                         |
+
+**ESCENARIO 3: OPERACIONES SIMULTANEAS** - **HU002 && HU003*
+
+| **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Múltiples usuarios (hasta 50) realizando operaciones (registro, edición, consultas) al mismo tiempo.                                                                                  |
+|ESTIMULO| Se producen varias transacciones simultáneas en la base de datos (por ejemplo, actualizaciones de stock).                                                                                |
+|ARTEFACTO| Módulo de concurrencia (ORM, transacciones) y capa de negocio.                                                                                 |
+|AMBIENTE| Producción con carga pico.                                                                                  |
+|RESPUESTA| El sistema procesa las operaciones sin bloqueos prolongados ni errores de concurrencia.                                                                                  |
+|MEDIDA DE RESPUESTA| Latencia promedio se mantiene estable y sin conflictos en la base de datos.                                                                                |                                                                         |
+
+**ESCENARIO 5: DISPONIBILIDAD**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -22,27 +43,9 @@
 |RESPUESTA| El sistema se mantiene operativo durante el pico de carga.                                                                                  |
 |MEDIDA DE RESPUESTA| Disponibilidad continua en condiciones de alto tráfico.                                                                                |                                                                         |
 
-**ESCENARIO 2: DISPONIBILIDAD**
 
-| **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
-|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Usuarios que operan en horarios pico.                                                                                  |
-|ESTIMULO| Se realizan operaciones simultáneas de registro, actualización y consulta de productos.                                                                                |
-|ARTEFACTO| Servidores y base de datos del sistema.                                                                                 |
-|AMBIENTE| Entorno de producción con carga normal a alta.                                                                                  |
-|RESPUESTA| El sistema permanece operativo al menos el 99.5% del tiempo.                                                                                  |
-|MEDIDA DE RESPUESTA| Uptime ≥ 99.5%.                                                                                |                                                                         |
 
-**ESCENARIO 2: DISPONIBILIDAD**
 
-| **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
-|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Usuarios que operan en horarios pico.                                                                                  |
-|ESTIMULO| Se realizan operaciones simultáneas de registro, actualización y consulta de productos.                                                                                |
-|ARTEFACTO| Servidores y base de datos del sistema.                                                                                 |
-|AMBIENTE| Entorno de producción con carga normal a alta.                                                                                  |
-|RESPUESTA| El sistema permanece operativo al menos el 99.5% del tiempo.                                                                                  |
-|MEDIDA DE RESPUESTA| Tiempo de respuesta ≥ 99.5%.                                                                                |                                                                         |
 
 **ESCENARIO 2: DISPONIBILIDAD**
 
