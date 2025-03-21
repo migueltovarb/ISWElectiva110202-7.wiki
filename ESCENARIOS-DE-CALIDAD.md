@@ -108,7 +108,8 @@
 |ARTEFACTO| Validaciones en la capa de negocio y en la base de datos.                                                                                |
 |AMBIENTE| Producción con validaciones activas.                                                                                  |
 |RESPUESTA| El sistema rechaza la entrada y muestra un mensaje de error descriptivo, evitando la inconsistencia.                                                                                |
-|MEDIDA DE RESPUESTA| Tasa de datos inválidos guardados = 0.                                                                               |    
+|MEDIDA DE RESPUESTA| Tasa de datos inválidos guardados = 0.                                                                                  
+
 
 **ESCENARIO 11: MINIMIZACIÓN DE COSTES OPERATIVOS**
 
