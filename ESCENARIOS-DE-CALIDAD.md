@@ -88,16 +88,16 @@
 |RESPUESTA| El usuario completa el registro en menos de 3 minutos, recibiendo mensajes claros en caso de error.                                                                               |
 |MEDIDA DE RESPUESTA| Tiempo promedio de registro < 3 minutos y alta satisfacción del usuario.                                                                               |     
 
-**ESCENARIO 9: ACTUALIZACIÓN EN TIEMPO REAL**
+**ESCENARIO 9: ACTUALIZACIÓN EN TIEMPO REAL** - **HU002, HU003 & HU005**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Usuarios que operan en horarios pico.                                                                                  |
-|ESTIMULO| Se realizan operaciones simultáneas de registro, actualización y consulta de productos.                                                                                |
-|ARTEFACTO| Servidores y base de datos del sistema.                                                                                 |
-|AMBIENTE| Entorno de producción con carga normal a alta.                                                                                  |
-|RESPUESTA| El sistema permanece operativo al menos el 99.5% del tiempo.                                                                                  |
-|MEDIDA DE RESPUESTA| Uptime ≥ 99.5%.                                                                                |                                                                         |
+|FUENTE | Empleado que actualiza el stock de un producto (por ejemplo, entrada de 20 unidades).                                                                                  |
+|ESTIMULO| Se realiza la actualización en el formulario correspondiente.                                                                                |
+|ARTEFACTO| Módulo de actualización de stock y capa de visualización en React.                                                                                 |
+|AMBIENTE| Producción con varios usuarios conectados simultáneamente.                                                                                  |
+|RESPUESTA| El stock se refleja al instante en la lista de productos y en la vista de movimientos.                                                                                  |
+|MEDIDA DE RESPUESTA| Latencia de actualización < 1 segundo para reflejar el cambio.                                                                                |                                                                         |
 
 **ESCENARIO 3: SEGURIDAD Y AUTENTICACION**
 
@@ -108,11 +108,21 @@
 |ARTEFACTO| Módulo de autenticación y gestión de sesiones.                                                                                |
 |AMBIENTE| Entorno de producción con HTTPS activado.                                                                                  |
 |RESPUESTA| El sistema valida las credenciales de forma segura y concede acceso en menos de 2 segundos; en caso de error, muestra un mensaje adecuado.                                                                                 |
-|MEDIDA DE RESPUESTA| Tiempo de autenticación < 2 segundos y sin incidentes de seguridad.                                                                                |                                                                         |
+|MEDIDA DE RESPUESTA| Tiempo de autenticación < 2 segundos y sin incidentes de seguridad.                                                                                |    
+                                                                     |
+**ESCENARIO 12: ESCALABILIDAD**
 
+| **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Aumento del 30% en la cantidad de productos y transacciones.                                                                                  |
+|ESTIMULO| Se simula un incremento en la carga de datos en el sistema.                                                                                 |
+|ARTEFACTO| Arquitectura modular y base de datos PostgreSQL.                                                                                |
+|AMBIENTE| Entorno de pruebas con alta carga simulada.                                                                                 |
+|RESPUESTA| El sistema responde sin degradar significativamente los tiempos de respuesta y el uso de recursos se mantiene dentro de los límites aceptables.                                                                               |
+|MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               | 
   
 
-**ESCENARIO 5: MANTENIBILIDAD Y ESCALABILIDAD**
+**ESCENARIO 13: MANTENIBILIDAD**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -122,16 +132,8 @@
 |AMBIENTE| Entorno de pruebas con alta carga simulada.                                                                                 |
 |RESPUESTA| El sistema responde sin degradar significativamente los tiempos de respuesta y el uso de recursos se mantiene dentro de los límites aceptables.                                                                               |
 |MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               | 
-**ESCENARIO 5: MANTENIBILIDAD Y ESCALABILIDAD**
 
-| **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
-|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Aumento del 30% en la cantidad de productos y transacciones.                                                                                  |
-|ESTIMULO| Se simula un incremento en la carga de datos en el sistema.                                                                                 |
-|ARTEFACTO| Arquitectura modular y base de datos PostgreSQL.                                                                                |
-|AMBIENTE| Entorno de pruebas con alta carga simulada.                                                                                 |
-|RESPUESTA| El sistema responde sin degradar significativamente los tiempos de respuesta y el uso de recursos se mantiene dentro de los límites aceptables.                                                                               |
-|MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               | 
+
 **ESCENARIO 5: MANTENIBILIDAD Y ESCALABILIDAD**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
