@@ -164,5 +164,14 @@
 |AMBIENTE| Entorno de pruebas con alta carga simulada.                                                                                 |
 |RESPUESTA| El sistema responde sin degradar significativamente los tiempos de respuesta y el uso de recursos se mantiene dentro de los límites aceptables.                                                                               |
 |MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               | 
+**ESCENARIO 5: MANTENIBILIDAD Y ESCALABILIDAD**
 
+| **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Aumento del 30% en la cantidad de productos y transacciones.                                                                                  |
+|ESTIMULO| Se simula un incremento en la carga de datos en el sistema.                                                                                 |
+|ARTEFACTO| Arquitectura modular y base de datos PostgreSQL.                                                                                |
+|AMBIENTE| Entorno de pruebas con alta carga simulada.                                                                                 |
+|RESPUESTA| El sistema responde sin degradar significativamente los tiempos de respuesta y el uso de recursos se mantiene dentro de los límites aceptables.                                                                               |
+|MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               | 
          
