@@ -65,7 +65,8 @@
 |ARTEFACTO| Servidor de aplicaciones y capa de datos (PostgreSQL).                                                                                 |
 |AMBIENTE| Entorno de producción en picos de uso.                                                                                  |
 |RESPUESTA| El sistema responde sin colapsar ni degradar excesivamente los tiempos de respuesta.                                                                                  |
-|MEDIDA DE RESPUESTA| Errores de timeout = 0 y tiempos de respuesta dentro de lo aceptable (< 3 segundos en promedio).                                                                                |                                                                         |
+|MEDIDA DE RESPUESTA| Errores de timeout = 0 y tiempos de respuesta dentro de lo aceptable (< 3 segundos en promedio).                                                                                                                                                       
+
 **ESCENARIO 7: RECUPERACIÓN ANTE FALLOS**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
