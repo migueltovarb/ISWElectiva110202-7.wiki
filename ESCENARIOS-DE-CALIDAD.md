@@ -32,6 +32,18 @@
 |RESPUESTA| El sistema procesa las operaciones sin bloqueos prolongados ni errores de concurrencia.                                                                                  |
 |MEDIDA DE RESPUESTA| Latencia promedio se mantiene estable y sin conflictos en la base de datos.                                                                                |                                                                         |
 
+**ESCENARIO 4: SEGURIDAD EN LA AUTENTICACIÓN** - **HU004, HU009 & HU010**
+
+| **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Usuario que ingresa credenciales en el formulario de inicio de sesión.                                                                                  |
+|ESTIMULO| Solicitud de autenticación para acceder a las funcionalidades del sistema.                                                                                |
+|ARTEFACTO| Módulo de autenticación (sesiones cifradas, validación de credenciales).                                                                                 |
+|AMBIENTE| Producción, con conexión HTTPS y usuarios legítimos.                                                                                  |
+|RESPUESTA| El sistema valida credenciales y otorga acceso seguro en menos de 2 segundos, bloqueando intentos no válidos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tasa de errores de autenticación mínima y tiempo de respuesta < 2 segundos.                                                                            |                                                                         |
+
+
 **ESCENARIO 5: DISPONIBILIDAD**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
@@ -44,40 +56,39 @@
 |MEDIDA DE RESPUESTA| Disponibilidad continua en condiciones de alto tráfico.                                                                                |                                                                         |
 
 
-
-
-
-**ESCENARIO 2: DISPONIBILIDAD**
+**ESCENARIO 6: CAPACIDAD DE USUARIOS CONCURRENTES **
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Usuarios que operan en horarios pico.                                                                                  |
-|ESTIMULO| Se realizan operaciones simultáneas de registro, actualización y consulta de productos.                                                                                |
-|ARTEFACTO| Servidores y base de datos del sistema.                                                                                 |
-|AMBIENTE| Entorno de producción con carga normal a alta.                                                                                  |
-|RESPUESTA| El sistema permanece operativo al menos el 99.5% del tiempo.                                                                                  |
-|MEDIDA DE RESPUESTA| Uptime ≥ 99.5%.                                                                                |                                                                         |
-**ESCENARIO 2: DISPONIBILIDAD**
+|FUENTE | Hasta 50 usuarios accediendo simultáneamente a funciones de registro, actualización y reportes.                                                                                  |
+|ESTIMULO| Carga concurrente en el backend y la base de datos.                                                                               |
+|ARTEFACTO| Servidor de aplicaciones y capa de datos (PostgreSQL).                                                                                 |
+|AMBIENTE| Entorno de producción en picos de uso.                                                                                  |
+|RESPUESTA| El sistema responde sin colapsar ni degradar excesivamente los tiempos de respuesta.                                                                                  |
+|MEDIDA DE RESPUESTA| Errores de timeout = 0 y tiempos de respuesta dentro de lo aceptable (< 3 segundos en promedio).                                                                                |                                                                         |
+**ESCENARIO 7: RECUPERACIÓN ANTE FALLOS**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Usuarios que operan en horarios pico.                                                                                  |
-|ESTIMULO| Se realizan operaciones simultáneas de registro, actualización y consulta de productos.                                                                                |
-|ARTEFACTO| Servidores y base de datos del sistema.                                                                                 |
-|AMBIENTE| Entorno de producción con carga normal a alta.                                                                                  |
-|RESPUESTA| El sistema permanece operativo al menos el 99.5% del tiempo.                                                                                  |
-|MEDIDA DE RESPUESTA| Uptime ≥ 99.5%.                                                                                |                                                                         |
-**ESCENARIO 2: DISPONIBILIDAD**
+|FUENTE | Un fallo de hardware o software que provoca la caída de la aplicación.                                                                                  |
+|ESTIMULO| Interrupción inesperada del servidor principal.                                                                                |
+|ARTEFACTO| Infraestructura de alta disponibilidad (backups, scripts de recuperación).                                                                                 |
+|AMBIENTE| Producción con respaldo y planes de contingencia.                                                                                  |
+|RESPUESTA| El sistema se restablece y vuelve a estar operativo en menos de 5 minutos.                                                                                  |
+|MEDIDA DE RESPUESTA| Tiempo de recuperación < 5 minutos.                                                                                |                                                                         |
+
+**ESCENARIO 8: USABILIDAD** - **HU001, HU002 & HU006**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Usuarios que operan en horarios pico.                                                                                  |
-|ESTIMULO| Se realizan operaciones simultáneas de registro, actualización y consulta de productos.                                                                                |
-|ARTEFACTO| Servidores y base de datos del sistema.                                                                                 |
-|AMBIENTE| Entorno de producción con carga normal a alta.                                                                                  |
-|RESPUESTA| El sistema permanece operativo al menos el 99.5% del tiempo.                                                                                  |
-|MEDIDA DE RESPUESTA| Uptime ≥ 99.5%.                                                                                |                                                                         |
-**ESCENARIO 2: DISPONIBILIDAD**
+|FUENTE | Usuario nuevo sin experiencia técnica.                                                                                  |
+|ESTIMULO| Intenta registrar un producto mediante el formulario de la plataforma.                                                                                |
+|ARTEFACTO| Interfaz de usuario (desarrollada en React).                                                                                 |
+|AMBIENTE| Producción, con conexión HTTPS y usuarios legítimos.                                                                                  |
+|RESPUESTA| El usuario completa el registro en menos de 3 minutos, recibiendo mensajes claros en caso de error.                                                                               |
+|MEDIDA DE RESPUESTA| Tiempo promedio de registro < 3 minutos y alta satisfacción del usuario.                                                                               |     
+
+**ESCENARIO 9: ACTUALIZACIÓN EN TIEMPO REAL**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -99,16 +110,7 @@
 |RESPUESTA| El sistema valida las credenciales de forma segura y concede acceso en menos de 2 segundos; en caso de error, muestra un mensaje adecuado.                                                                                 |
 |MEDIDA DE RESPUESTA| Tiempo de autenticación < 2 segundos y sin incidentes de seguridad.                                                                                |                                                                         |
 
-**ESCENARIO 4: USABILIDAD**
-
-| **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
-|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Usuario nuevo sin experiencia técnica.                                                                                  |
-|ESTIMULO| Intenta registrar un producto mediante el formulario de la plataforma.                                                                                |
-|ARTEFACTO| Interfaz de usuario (desarrollada en React).                                                                                 |
-|AMBIENTE| Producción, con conexión HTTPS y usuarios legítimos.                                                                                  |
-|RESPUESTA| El usuario completa el registro en menos de 3 minutos, recibiendo mensajes claros en caso de error.                                                                               |
-|MEDIDA DE RESPUESTA| Tiempo promedio de registro < 3 minutos y alta satisfacción del usuario.                                                                               |       
+  
 
 **ESCENARIO 5: MANTENIBILIDAD Y ESCALABILIDAD**
 
