@@ -99,16 +99,28 @@
 |RESPUESTA| El stock se refleja al instante en la lista de productos y en la vista de movimientos.                                                                                  |
 |MEDIDA DE RESPUESTA| Latencia de actualización < 1 segundo para reflejar el cambio.                                                                                |                                                                         |
 
-**ESCENARIO 3: SEGURIDAD Y AUTENTICACION**
+**ESCENARIO 10: INTEGRIDAD DE DATOS**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Usuario que intenta iniciar sesión.                                                                                  |
-|ESTIMULO| Se envían credenciales a través de una conexión segura.                                                                                 |
-|ARTEFACTO| Módulo de autenticación y gestión de sesiones.                                                                                |
-|AMBIENTE| Entorno de producción con HTTPS activado.                                                                                  |
-|RESPUESTA| El sistema valida las credenciales de forma segura y concede acceso en menos de 2 segundos; en caso de error, muestra un mensaje adecuado.                                                                                 |
-|MEDIDA DE RESPUESTA| Tiempo de autenticación < 2 segundos y sin incidentes de seguridad.                                                                                |    
+|FUENTE | Usuario que intenta ingresar una cantidad negativa o un precio nulo.                                                                                  |
+|ESTIMULO| El formulario de registro/edición recibe valores no válidos.                                                                                 |
+|ARTEFACTO| Validaciones en la capa de negocio y en la base de datos.                                                                                |
+|AMBIENTE| Producción con validaciones activas.                                                                                  |
+|RESPUESTA| El sistema rechaza la entrada y muestra un mensaje de error descriptivo, evitando la inconsistencia.                                                                                |
+|MEDIDA DE RESPUESTA| Tasa de datos inválidos guardados = 0.                                                                               |    
+
+**ESCENARIO 11: MINIMIZACIÓN DE COSTES OPERATIVOS**
+
+| **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Carga de usuarios y operaciones en horas pico, bajo un presupuesto de infraestructura limitado.                                                                                  |
+|ESTIMULO| Varias operaciones simultáneas (registro de productos, consultas, reportes) que incrementan el uso de CPU y RAM.                                                                                 |
+|ARTEFACTO| Servidores de aplicación, base de datos y servicios de alojamiento.                                                                                |
+|AMBIENTE| Producción, con monitorización de costos en la nube o servidores locales.                                                                                 |
+|RESPUESTA| El sistema responde sin degradar significativamente los tiempos de respuesta y el uso de recursos se mantiene dentro de los límites aceptables.                                                                               |
+|MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               | 
+
                                                                      |
 **ESCENARIO 12: ESCALABILIDAD**
 
@@ -119,7 +131,7 @@
 |ARTEFACTO| Arquitectura modular y base de datos PostgreSQL.                                                                                |
 |AMBIENTE| Entorno de pruebas con alta carga simulada.                                                                                 |
 |RESPUESTA| El sistema responde sin degradar significativamente los tiempos de respuesta y el uso de recursos se mantiene dentro de los límites aceptables.                                                                               |
-|MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               | 
+|MEDIDA DE RESPUESTA| El gasto en infraestructura no supera el presupuesto asignado y el uso de CPU/RAM se mantiene por debajo de umbrales críticos.                                                                             | 
   
 
 **ESCENARIO 13: MANTENIBILIDAD**
@@ -134,16 +146,7 @@
 |MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               | 
 
 
-**ESCENARIO 5: MANTENIBILIDAD Y ESCALABILIDAD**
 
-| **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
-|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Aumento del 30% en la cantidad de productos y transacciones.                                                                                  |
-|ESTIMULO| Se simula un incremento en la carga de datos en el sistema.                                                                                 |
-|ARTEFACTO| Arquitectura modular y base de datos PostgreSQL.                                                                                |
-|AMBIENTE| Entorno de pruebas con alta carga simulada.                                                                                 |
-|RESPUESTA| El sistema responde sin degradar significativamente los tiempos de respuesta y el uso de recursos se mantiene dentro de los límites aceptables.                                                                               |
-|MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               | 
 **ESCENARIO 5: MANTENIBILIDAD Y ESCALABILIDAD**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
