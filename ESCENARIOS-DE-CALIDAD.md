@@ -1,11 +1,11 @@
 # **ESCENARIOS DE CALIDAD**
-**ESCENARIO 1: RENDIMIENTO EN BÚSQUEDA**
+**ESCENARIO 1: RENDIMIENTO EN BÚSQUEDA** - HU006
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Usuario que realiza una búsqueda en el sistema.                                                                                   |
-|ESTIMULO| Se consulta el inventario con una base de datos de gran tamaño (por ejemplo, 10,000 productos).                                                                                  |
-|ARTEFACTO| Módulo de búsqueda del sistema.                                                                                 |
+|FUENTE | Usuario que realiza una búsqueda de productos (por nombre, código o categoría).                                                                                 |
+|ESTIMULO| Se inicia una búsqueda de productos con datos cargados en la base (ej. 10,000 registros).                                                                                 |
+|ARTEFACTO| Módulo de búsqueda en el frontend y la API de consulta al backend.|
 |AMBIENTE| Entorno de producción en condiciones normales.                                                                                 |
 |RESPUESTA| Los resultados se muestran en menos de 2 segundos.                                                                                  |
 |MEDIDA DE RESPUESTA| Tiempo de respuesta < 2 segundos.                                                                                |                                                                         |
@@ -21,6 +21,7 @@
 |AMBIENTE| Entorno de producción con carga normal a alta.                                                                                  |
 |RESPUESTA| El sistema permanece operativo al menos el 99.5% del tiempo.                                                                                  |
 |MEDIDA DE RESPUESTA| Uptime ≥ 99.5%.                                                                                |                                                                         |
+
 **ESCENARIO 2: DISPONIBILIDAD**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
@@ -31,6 +32,7 @@
 |AMBIENTE| Entorno de producción con carga normal a alta.                                                                                  |
 |RESPUESTA| El sistema permanece operativo al menos el 99.5% del tiempo.                                                                                  |
 |MEDIDA DE RESPUESTA| Uptime ≥ 99.5%.                                                                                |                                                                         |
+
 **ESCENARIO 2: DISPONIBILIDAD**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
@@ -40,7 +42,8 @@
 |ARTEFACTO| Servidores y base de datos del sistema.                                                                                 |
 |AMBIENTE| Entorno de producción con carga normal a alta.                                                                                  |
 |RESPUESTA| El sistema permanece operativo al menos el 99.5% del tiempo.                                                                                  |
-|MEDIDA DE RESPUESTA| Uptime ≥ 99.5%.                                                                                |                                                                         |
+|MEDIDA DE RESPUESTA| Tiempo de respuesta ≥ 99.5%.                                                                                |                                                                         |
+
 **ESCENARIO 2: DISPONIBILIDAD**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
