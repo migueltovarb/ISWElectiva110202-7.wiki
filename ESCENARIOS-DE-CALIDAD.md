@@ -121,8 +121,7 @@
 |AMBIENTE| Producción, con monitorización de costos en la nube o servidores locales.                                                                                 |
 |RESPUESTA| El sistema responde sin degradar significativamente los tiempos de respuesta y el uso de recursos se mantiene dentro de los límites aceptables.                                                                               |
 |MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               | 
-
-                                                                     |
+                                                                    
 **ESCENARIO 12: ESCALABILIDAD**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
