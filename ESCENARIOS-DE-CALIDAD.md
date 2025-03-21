@@ -167,6 +167,7 @@
 |AMBIENTE| Entorno de producción con conexión a servicios externos mediante protocolos seguros (HTTPS).                                                                                 |
 |RESPUESTA| Las integraciones se llevan a cabo sin errores, con tiempos de respuesta aceptables (< 3 seg).                                                                               |
 |MEDIDA DE RESPUESTA| Las integraciones se llevan a cabo sin errores, con tiempos de respuesta aceptables (< 3 seg)..                                                                               | 
+
 **ESCENARIO 16: GENERACIÓN DE REPORTES**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
@@ -176,7 +177,9 @@
 |ARTEFACTO| Módulo de reportes en backend, biblioteca de generación (por ejemplo, PDFKit o similar).                                                                                |
 |AMBIENTE| Producción con datos reales y alto volumen de productos.                                                                                 |
 |RESPUESTA| El reporte se crea y se descarga en pocos segundos sin bloquear al resto de usuarios.                                                                               |
-|MEDIDA DE RESPUESTA| Tiempo de generación < 5 segundos, CPU < 70% de uso durante la operación.                                                                               | 
+|MEDIDA DE RESPUESTA| Tiempo de generación < 5 segundos, CPU < 70% de uso durante la operación.                                                                               
+
+
 **ESCENARIO 17: EXPERIENCIA DE USUARIO**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
