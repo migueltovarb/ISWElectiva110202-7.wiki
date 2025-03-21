@@ -21,7 +21,7 @@
 |RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
 |MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |                                                                         |
 
-**ESCENARIO 3: OPERACIONES SIMULTANEAS** - **HU002 && HU003*
+**ESCENARIO 3: OPERACIONES SIMULTANEAS** - **HU002 & HU003*
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -56,7 +56,7 @@
 |MEDIDA DE RESPUESTA| Disponibilidad continua en condiciones de alto tráfico.                                                                                |                                                                         |
 
 
-**ESCENARIO 6: CAPACIDAD DE USUARIOS CONCURRENTES **
+**ESCENARIO 6: CAPACIDAD DE USUARIOS CONCURRENTES**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
