@@ -1,1 +1,1 @@
-![User Story Mapping](https://github.com/user-attachments/assets/31862b2c-7cc7-4cc0-af5c-a163a570250d)
+[User Story Mapping.pdf](https://github.com/user-attachments/files/19377546/User.Story.Mapping.pdf)
