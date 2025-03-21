@@ -34,8 +34,8 @@
 |RESCAL002| Actualización en Tiempo Real: Cambios en el inventario (entradas, salidas, devoluciones) deben verse reflejados al instante para mantener la integridad de la información y cumplir con los requisitos de notificación de stock bajo.                                                                                |
 |RESCAL003 | Seguridad de la Información: Se implementarán prácticas de cifrado de contraseñas, protección contra inyección SQL y manejo seguro de sesiones, en consonancia con las exigencias de confidencialidad y los roles definidos.                                                                          |
 |RESCAL004 | Mantenibilidad: El diseño y la arquitectura deben permitir la incorporación de nuevas funcionalidades (por ejemplo, integración con otros sistemas de almacén) sin interrupciones prolongadas del servicio.                                                                             |
-|RESCAL005 | Soporte de Crecimiento en Inventario: El sistema debe tolerar un aumento sustancial en el número de productos y movimientos (por ejemplo, 30% adicional) sin degradar la experiencia de uso ni el tiempo de respuesta.                                                                           |
-
+|RESCAL005 | Soporte de Crecimiento en Inventario: El sistema debe tolerar un aumento sustancial en el número de productos y movimientos (por ejemplo, 30% adicional) sin degradar la experiencia de uso ni el tiempo de respuesta.  
+                                                                         |
 ## 3 RESTRICCIONES TECNOLOGICÁS
 | **RESTRICCION**                    | **DESCRIPCION**         
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
