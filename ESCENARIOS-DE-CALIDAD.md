@@ -19,8 +19,8 @@
 |ESTIMULO| Se realizan operaciones simultáneas de registro, actualización y consulta de productos.                                                                                |
 |ARTEFACTO| Servidores y base de datos del sistema.                                                                                 |
 |AMBIENTE| Entorno de producción con carga normal a alta.                                                                                  |
-|RESPUESTA| El sistema permanece operativo al menos el 99.5% del tiempo.                                                                                  |
-|MEDIDA DE RESPUESTA| Uptime ≥ 99.5%.                                                                                |                                                                         |
+|RESPUESTA| El sistema se mantiene operativo durante el pico de carga.                                                                                  |
+|MEDIDA DE RESPUESTA| Disponibilidad continua en condiciones de alto tráfico.                                                                                |                                                                         |
 
 **ESCENARIO 2: DISPONIBILIDAD**
 
