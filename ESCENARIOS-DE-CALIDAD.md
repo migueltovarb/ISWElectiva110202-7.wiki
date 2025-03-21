@@ -21,7 +21,7 @@
 |RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
 |MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |                                                                         |
 
-**ESCENARIO 3: OPERACIONES SIMULTANEAS** - **HU002 & HU003*
+**ESCENARIO 3: OPERACIONES SIMULTANEAS** - **HU002 & HU003**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -99,7 +99,7 @@
 |RESPUESTA| El stock se refleja al instante en la lista de productos y en la vista de movimientos.                                                                                  |
 |MEDIDA DE RESPUESTA| Latencia de actualización < 1 segundo para reflejar el cambio.                                                                                |                                                                         |
 
-**ESCENARIO 10: INTEGRIDAD DE DATOS**
+**ESCENARIO 10: INTEGRIDAD DE DATOS** - **HU001, HU002 & HU011**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -146,45 +146,45 @@
 |MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               | 
 
 
-
-**ESCENARIO 5: MANTENIBILIDAD Y ESCALABILIDAD**
-
-| **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
-|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Aumento del 30% en la cantidad de productos y transacciones.                                                                                  |
-|ESTIMULO| Se simula un incremento en la carga de datos en el sistema.                                                                                 |
-|ARTEFACTO| Arquitectura modular y base de datos PostgreSQL.                                                                                |
-|AMBIENTE| Entorno de pruebas con alta carga simulada.                                                                                 |
-|RESPUESTA| El sistema responde sin degradar significativamente los tiempos de respuesta y el uso de recursos se mantiene dentro de los límites aceptables.                                                                               |
-|MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               | 
-**ESCENARIO 5: MANTENIBILIDAD Y ESCALABILIDAD**
+**ESCENARIO 14: INTERFAZ RESPONSIVA**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Aumento del 30% en la cantidad de productos y transacciones.                                                                                  |
-|ESTIMULO| Se simula un incremento en la carga de datos en el sistema.                                                                                 |
-|ARTEFACTO| Arquitectura modular y base de datos PostgreSQL.                                                                                |
-|AMBIENTE| Entorno de pruebas con alta carga simulada.                                                                                 |
-|RESPUESTA| El sistema responde sin degradar significativamente los tiempos de respuesta y el uso de recursos se mantiene dentro de los límites aceptables.                                                                               |
-|MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               | 
-**ESCENARIO 5: MANTENIBILIDAD Y ESCALABILIDAD**
+|FUENTE | Usuarios que acceden desde distintos dispositivos (PC, tablet, móvil).                                                                                  |
+|ESTIMULO| Cambio de resolución y tamaño de pantalla.                                                                                 |
+|ARTEFACTO| Interfaz en React con diseño responsivo.                                                                               |
+|AMBIENTE| Producción o pruebas con variedad de dispositivos.                                                                            |
+|RESPUESTA| La interfaz se adapta sin pérdida de funcionalidad ni de legibilidad.                                                                               |
+|MEDIDA DE RESPUESTA| Pruebas de usabilidad confirman visualización óptima en resoluciones clave (desktop, tablet, móvil).                                                                               | 
+
+**ESCENARIO 15: INTEGRACION EXTERNA**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Aumento del 30% en la cantidad de productos y transacciones.                                                                                  |
-|ESTIMULO| Se simula un incremento en la carga de datos en el sistema.                                                                                 |
-|ARTEFACTO| Arquitectura modular y base de datos PostgreSQL.                                                                                |
-|AMBIENTE| Entorno de pruebas con alta carga simulada.                                                                                 |
-|RESPUESTA| El sistema responde sin degradar significativamente los tiempos de respuesta y el uso de recursos se mantiene dentro de los límites aceptables.                                                                               |
-|MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               | 
-**ESCENARIO 5: MANTENIBILIDAD Y ESCALABILIDAD**
+|FUENTE | Servicios externos (proveedores de información, sistemas logísticos) que consultan o envían datos al sistema.                                                                                  |
+|ESTIMULO| Se realizan llamadas a la API REST para intercambiar información de inventario.                                                                                |
+|ARTEFACTO| API RESTful desarrollada en Django, endpoints de integración.                                                                                |
+|AMBIENTE| Entorno de producción con conexión a servicios externos mediante protocolos seguros (HTTPS).                                                                                 |
+|RESPUESTA| Las integraciones se llevan a cabo sin errores, con tiempos de respuesta aceptables (< 3 seg).                                                                               |
+|MEDIDA DE RESPUESTA| Las integraciones se llevan a cabo sin errores, con tiempos de respuesta aceptables (< 3 seg)..                                                                               | 
+**ESCENARIO 16: GENERACIÓN DE REPORTES**
 
 | **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|FUENTE | Aumento del 30% en la cantidad de productos y transacciones.                                                                                  |
-|ESTIMULO| Se simula un incremento en la carga de datos en el sistema.                                                                                 |
-|ARTEFACTO| Arquitectura modular y base de datos PostgreSQL.                                                                                |
-|AMBIENTE| Entorno de pruebas con alta carga simulada.                                                                                 |
-|RESPUESTA| El sistema responde sin degradar significativamente los tiempos de respuesta y el uso de recursos se mantiene dentro de los límites aceptables.                                                                               |
-|MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               | 
+|FUENTE | Administrador que solicita un reporte de inventario en PDF/Excel.                                                                                  |
+|ESTIMULO| Se ejecuta la generación de reportes con datos masivos (miles de productos).                                                                                 |
+|ARTEFACTO| Módulo de reportes en backend, biblioteca de generación (por ejemplo, PDFKit o similar).                                                                                |
+|AMBIENTE| Producción con datos reales y alto volumen de productos.                                                                                 |
+|RESPUESTA| El reporte se crea y se descarga en pocos segundos sin bloquear al resto de usuarios.                                                                               |
+|MEDIDA DE RESPUESTA| Tiempo de generación < 5 segundos, CPU < 70% de uso durante la operación.                                                                               | 
+**ESCENARIO 17: EXPERIENCIA DE USUARIO**
+
+| **ELEMENTO**                    | **DESCRIPCION**                                                                                                                                                       |
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|FUENTE | Empleado o administrador que realiza múltiples operaciones (búsqueda, registro, edición)                                                                             |
+|ESTIMULO| Interacción continua con la interfaz (formularios, menús, notificaciones).                                                                                |
+|ARTEFACTO| Interfaz React, componentes de UI, feedback visual (mensajes, alertas).                                                                                |
+|AMBIENTE| Producción con usuarios con distintos niveles de experiencia.                                                                                 |
+|RESPUESTA| El usuario recibe mensajes claros, retroalimentación inmediata y navegación intuitiva sin atascos.                                                                               |
+|MEDIDA DE RESPUESTA| Tasa de satisfacción alta en encuestas o feedback, y mínimos reportes de confusión o errores de uso.                                                                               | 
          
