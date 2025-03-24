@@ -1,17 +1,24 @@
 **VISTA DE CONTEXTO**
-![image](https://github.com/user-attachments/assets/c26eeaf0-c5b7-4043-89a7-d41e0039bed7)
+
+![DiagramaDeContexto](https://github.com/user-attachments/assets/c44633e9-15f0-4669-89e8-f55c3b370802)
 
 **VISTA DE FUNCIONAL**
-![image](https://github.com/user-attachments/assets/937ee4ef-0e15-4c1b-a4e9-5baf0cc49a5e)
+
+![WhatsApp Image 2025-03-24 at 14 17 47](https://github.com/user-attachments/assets/1c5dab23-3e2e-488f-984a-874b5b4e1e52)
+
 
 **VISTA DE DESARROLLO**
-![image](https://github.com/user-attachments/assets/e093a4b8-bcfc-446a-9c1a-a535121b7144)
+
+![Clases visuett](https://github.com/user-attachments/assets/43462b14-9d5d-4a47-889e-305de31bd94b)
 
 **VISTA DE DESPLIEGUE**
-![image](https://github.com/user-attachments/assets/27865ded-5e5d-4400-a0dc-ec1d88b91b53)
+
+![DespliegueVisuette](https://github.com/user-attachments/assets/b08bd810-a493-4ef3-95cd-a8710c814ad3)
+
 
 **VISTA DE INFORMACION**
-![image](https://github.com/user-attachments/assets/f69d532f-c132-467a-8232-51d88c3d7277)
+
+![InformacionVisuette](https://github.com/user-attachments/assets/bf319911-fe3f-4977-8b43-09fba15f3f5b)
 
 https://miro.com/app/board/uXjVINl3M8w=/
 
