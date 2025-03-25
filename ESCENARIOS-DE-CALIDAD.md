@@ -8,7 +8,7 @@
 |ARTEFACTO| Módulo de búsqueda en el frontend y la API de consulta al backend.|
 |AMBIENTE| Entorno de producción en condiciones normales.                                                                                 |
 |RESPUESTA| Los resultados se muestran en menos de 2 segundos.                                                                                  |
-|MEDIDA DE RESPUESTA| Tiempo de respuesta < 2 segundos.                                                                                |                                                                         |
+|MEDIDA DE RESPUESTA| Tiempo de respuesta < 2 segundos                                                                                |                                                                         |
 
 **ESCENARIO 2: CARGA DE LISTAS** - **HU006 & HU007**
 
@@ -19,7 +19,7 @@
 |ARTEFACTO| Módulo de “Lista de Proveedores” o “Lista de Productos” en el frontend y API de backend.                                                                                 |
 |AMBIENTE| Entorno de producción con un número medio de usuarios concurrentes.                                                                                  |
 |RESPUESTA| La lista se muestra al usuario en un tiempo máximo de 3 segundos.                                                                                  |
-|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos.                                                                                |                                                                         |
+|MEDIDA DE RESPUESTA| Tiempo de carga < 3 segundos                                                                                |                                                                         |
 
 **ESCENARIO 3: OPERACIONES SIMULTANEAS** - **HU002 & HU003**
 
@@ -30,7 +30,7 @@
 |ARTEFACTO| Módulo de concurrencia (ORM, transacciones) y capa de negocio.                                                                                 |
 |AMBIENTE| Producción con carga pico.                                                                                  |
 |RESPUESTA| El sistema procesa las operaciones sin bloqueos prolongados ni errores de concurrencia.                                                                                  |
-|MEDIDA DE RESPUESTA| Latencia promedio se mantiene estable y sin conflictos en la base de datos.                                                                                |                                                                         |
+|MEDIDA DE RESPUESTA| Tiempo de respuesta < 2 segundos                                                                                |                                                                         |
 
 **ESCENARIO 4: SEGURIDAD EN LA AUTENTICACIÓN** - **HU004, HU009 & HU010**
 
@@ -41,7 +41,7 @@
 |ARTEFACTO| Módulo de autenticación (sesiones cifradas, validación de credenciales).                                                                                 |
 |AMBIENTE| Producción, con conexión HTTPS y usuarios legítimos.                                                                                  |
 |RESPUESTA| El sistema valida credenciales y otorga acceso seguro en menos de 2 segundos, bloqueando intentos no válidos.                                                                                  |
-|MEDIDA DE RESPUESTA| Tasa de errores de autenticación mínima y tiempo de respuesta < 2 segundos.                                                                            |                                                                         |
+|MEDIDA DE RESPUESTA| Tiempo de autenticación < 2 segundos                                                                            |                                                                         |
 
 
 **ESCENARIO 5: DISPONIBILIDAD**
@@ -53,7 +53,7 @@
 |ARTEFACTO| Servidores y base de datos del sistema.                                                                                 |
 |AMBIENTE| Entorno de producción con carga normal a alta.                                                                                  |
 |RESPUESTA| El sistema se mantiene operativo durante el pico de carga.                                                                                  |
-|MEDIDA DE RESPUESTA| Disponibilidad continua en condiciones de alto tráfico.                                                                                |                                                                         |
+|MEDIDA DE RESPUESTA| Tiempo de inactividad < 1 minuto                                                                                |                                                                         |
 
 
 **ESCENARIO 6: CAPACIDAD DE USUARIOS CONCURRENTES**
@@ -65,7 +65,7 @@
 |ARTEFACTO| Servidor de aplicaciones y capa de datos (PostgreSQL).                                                                                 |
 |AMBIENTE| Entorno de producción en picos de uso.                                                                                  |
 |RESPUESTA| El sistema responde sin colapsar ni degradar excesivamente los tiempos de respuesta.                                                                                  |
-|MEDIDA DE RESPUESTA| Errores de timeout = 0 y tiempos de respuesta dentro de lo aceptable (< 3 segundos en promedio).                                                                                                                                                       
+|MEDIDA DE RESPUESTA| Tiempo de respuesta < 3 segundos.                                                                                                                                                       
 
 **ESCENARIO 7: RECUPERACIÓN ANTE FALLOS**
 
@@ -76,7 +76,7 @@
 |ARTEFACTO| Infraestructura de alta disponibilidad (backups, scripts de recuperación).                                                                                 |
 |AMBIENTE| Producción con respaldo y planes de contingencia.                                                                                  |
 |RESPUESTA| El sistema se restablece y vuelve a estar operativo en menos de 5 minutos.                                                                                  |
-|MEDIDA DE RESPUESTA| Tiempo de recuperación < 5 minutos.                                                                                |                                                                         |
+|MEDIDA DE RESPUESTA| Tiempo de recuperación < 5 minutos                                                                                |                                                                         |
 
 **ESCENARIO 8: USABILIDAD** - **HU001, HU002 & HU006**
 
@@ -87,7 +87,7 @@
 |ARTEFACTO| Interfaz de usuario (desarrollada en React).                                                                                 |
 |AMBIENTE| Producción, con conexión HTTPS y usuarios legítimos.                                                                                  |
 |RESPUESTA| El usuario completa el registro en menos de 3 minutos, recibiendo mensajes claros en caso de error.                                                                               |
-|MEDIDA DE RESPUESTA| Tiempo promedio de registro < 3 minutos y alta satisfacción del usuario.                                                                               |     
+|MEDIDA DE RESPUESTA| Tiempo promedio de registro < 3 minutos                                                                              |     
 
 **ESCENARIO 9: ACTUALIZACIÓN EN TIEMPO REAL** - **HU002, HU003 & HU005**
 
@@ -98,7 +98,7 @@
 |ARTEFACTO| Módulo de actualización de stock y capa de visualización en React.                                                                                 |
 |AMBIENTE| Producción con varios usuarios conectados simultáneamente.                                                                                  |
 |RESPUESTA| El stock se refleja al instante en la lista de productos y en la vista de movimientos.                                                                                  |
-|MEDIDA DE RESPUESTA| Latencia de actualización < 1 segundo para reflejar el cambio.                                                                                |                                                                         |
+|MEDIDA DE RESPUESTA| Latencia de actualización < 1 segundo                                                                                |                                                                         |
 
 **ESCENARIO 10: INTEGRIDAD DE DATOS** - **HU001, HU002 & HU011**
 
@@ -109,7 +109,7 @@
 |ARTEFACTO| Validaciones en la capa de negocio y en la base de datos.                                                                                |
 |AMBIENTE| Producción con validaciones activas.                                                                                  |
 |RESPUESTA| El sistema rechaza la entrada y muestra un mensaje de error descriptivo, evitando la inconsistencia.                                                                                
-|MEDIDA DE RESPUESTA| Tasa de datos inválidos guardados = 0.                                                                                  
+|MEDIDA DE RESPUESTA| Tiempo de validación < 1 segundo                                                                                  
 
 
 **ESCENARIO 11: MINIMIZACIÓN DE COSTES OPERATIVOS**
@@ -121,7 +121,7 @@
 |ARTEFACTO| Servidores de aplicación, base de datos y servicios de alojamiento.                                                                                |
 |AMBIENTE| Producción, con monitorización de costos en la nube o servidores locales.                                                                                 |
 |RESPUESTA| El sistema responde sin degradar significativamente los tiempos de respuesta y el uso de recursos se mantiene dentro de los límites aceptables.                                                                               |
-|MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               | 
+|MEDIDA DE RESPUESTA| Tiempo de respuesta < 3 segundos                                                                               | 
                                                                     
 **ESCENARIO 12: ESCALABILIDAD**
 
@@ -132,7 +132,7 @@
 |ARTEFACTO| Arquitectura modular y base de datos PostgreSQL.                                                                                |
 |AMBIENTE| Entorno de pruebas con alta carga simulada.                                                                                 |
 |RESPUESTA| El sistema responde sin degradar significativamente los tiempos de respuesta y el uso de recursos se mantiene dentro de los límites aceptables.                                                                               |
-|MEDIDA DE RESPUESTA| El gasto en infraestructura no supera el presupuesto asignado y el uso de CPU/RAM se mantiene por debajo de umbrales críticos.                                                                             | 
+|MEDIDA DE RESPUESTA| Tiempo de respuesta < 3 segundos                                                                             | 
   
 
 **ESCENARIO 13: MANTENIBILIDAD**
@@ -144,7 +144,7 @@
 |ARTEFACTO| Arquitectura modular y base de datos PostgreSQL.                                                                                |
 |AMBIENTE| Entorno de pruebas con alta carga simulada.                                                                                 |
 |RESPUESTA| El sistema responde sin degradar significativamente los tiempos de respuesta y el uso de recursos se mantiene dentro de los límites aceptables.                                                                               |
-|MEDIDA DE RESPUESTA| Tiempo de respuesta y uso de CPU/memoria dentro de los parámetros definidos, sin interrupciones o caídas notables.                                                                               | 
+|MEDIDA DE RESPUESTA| Tiempo de despliegue < 5 minutos                                                                               | 
 
 
 **ESCENARIO 14: INTERFAZ RESPONSIVA**
@@ -156,7 +156,7 @@
 |ARTEFACTO| Interfaz en React con diseño responsivo.                                                                               |
 |AMBIENTE| Producción o pruebas con variedad de dispositivos.                                                                            |
 |RESPUESTA| La interfaz se adapta sin pérdida de funcionalidad ni de legibilidad.                                                                               |
-|MEDIDA DE RESPUESTA| Pruebas de usabilidad confirman visualización óptima en resoluciones clave (desktop, tablet, móvil).                                                                               | 
+|MEDIDA DE RESPUESTA| Tiempo de reacomodo < 1 segundo                                                                               | 
 
 **ESCENARIO 15: INTEGRACION EXTERNA**
 
@@ -167,7 +167,7 @@
 |ARTEFACTO| API RESTful desarrollada en Django, endpoints de integración.                                                                                |
 |AMBIENTE| Entorno de producción con conexión a servicios externos mediante protocolos seguros (HTTPS).                                                                                 |
 |RESPUESTA| Las integraciones se llevan a cabo sin errores, con tiempos de respuesta aceptables (< 3 seg).                                                                               |
-|MEDIDA DE RESPUESTA| Las integraciones se llevan a cabo sin errores, con tiempos de respuesta aceptables (< 3 seg)..                                                                               | 
+|MEDIDA DE RESPUESTA| Tiempo de respuesta < 3 segundos                                                                               | 
 
 **ESCENARIO 16: GENERACIÓN DE REPORTES**
 
@@ -178,7 +178,7 @@
 |ARTEFACTO| Módulo de reportes en backend, biblioteca de generación (por ejemplo, PDFKit o similar).                                                                                |
 |AMBIENTE| Producción con datos reales y alto volumen de productos.                                                                                 |
 |RESPUESTA| El reporte se crea y se descarga en pocos segundos sin bloquear al resto de usuarios.                                                                               |
-|MEDIDA DE RESPUESTA| Tiempo de generación < 5 segundos, CPU < 70% de uso durante la operación.                                                                               
+|MEDIDA DE RESPUESTA| Tiempo de generación < 5 segundos                                                                               
 
 
 **ESCENARIO 17: EXPERIENCIA DE USUARIO**
@@ -190,5 +190,5 @@
 |ARTEFACTO| Interfaz React, componentes de UI, feedback visual (mensajes, alertas).                                                                                |
 |AMBIENTE| Producción con usuarios con distintos niveles de experiencia.                                                                                 |
 |RESPUESTA| El usuario recibe mensajes claros, retroalimentación inmediata y navegación intuitiva sin atascos.                                                                               |
-|MEDIDA DE RESPUESTA| Tasa de satisfacción alta en encuestas o feedback, y mínimos reportes de confusión o errores de uso.                                                                               | 
+|MEDIDA DE RESPUESTA| Tiempo de retroalimentación < 2 segundos                                                                               | 
          
