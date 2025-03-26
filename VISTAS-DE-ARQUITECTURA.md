@@ -21,7 +21,6 @@
 
 ![image](https://github.com/user-attachments/assets/3a65bdcf-627a-40fb-93dd-d70894234dbe)
 
-https://miro.com/app/board/uXjVINl3M8w=/
 
 
 
