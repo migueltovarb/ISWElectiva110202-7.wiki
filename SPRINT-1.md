@@ -62,7 +62,6 @@
 |              | Crear Serializador                                        | 1      |
 |              | Crear APIView                                             | 1      |
 |              | Crear Rutas                                               | 1      |
-| **Total HU013** |                                                     | **5**  |
 | **HU014**    | Crear Modelo (Productos Obsoletos o Descontinuados)        | 1      |
 |              | Crear Serializador                                        | 1      |
 |              | Crear APIView                                             | 1      |
