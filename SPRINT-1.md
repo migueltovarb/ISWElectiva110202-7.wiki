@@ -29,3 +29,55 @@
 | **Implementar Lógica de Notificación**| Programar la lógica que, al detectar que el stock de un producto es inferior al umbral, actualice el estado del producto, despliegue la notificación y envíe el correo electrónico al administrador.|
 | **Desplegar Tabla de Stock al Restablecer** | Programar la funcionalidad que, una vez que el stock se reestablezca por encima del umbral, muestre automáticamente una tabla actualizada de stock en la interfaz, evidenciando el cambio de estado.  |
 
+| **HU012 – Control de Consumo Interno**                                                                                                       |
+|-----------------------------------------------------------------------------------------------------------------------------------------------|
+| **Crear modelo**                                                                                                                              |
+| **Crear serializador**                                                                                                                        |
+| **Crear view**                                                                                                                                |
+| **Crear ruta**                                                                                                                                |
+| **Crear componente frontend**                                                                                                                 |
+| Crear un formulario o pantalla que permita al usuario registrar el consumo interno y muestre el mensaje de confirmación. Incluir opción para generar o visualizar el reporte mensual en la interfaz. |
+| **HU013 – Gestión de Transferencias de Inventario**                                                                                                                                   |
+|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Crear modelo**                                                                                                                                                                       |
+| **Crear serializador**                                                                                                                                                                 |
+| **Crear view**                                                                                                                                                                         |
+| **Crear ruta**                                                                                                                                                                         |
+| **Crear componente frontend**                                                                                                                                                          |
+| Crear un formulario o pantalla que permita al usuario registrar la transferencia y que despliegue un historial de transferencias. Permitir exportar el historial a PDF o Excel para su análisis. |
+
+| **HU014 – Gestión de Productos Obsoletos o Descontinuados**                                                                                                                                               |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Crear modelo**                                                                                                                                                                                          |
+| **Crear serializador**                                                                                                                                                                                    |
+| **Crear view**                                                                                                                                                                                            |
+| **Crear ruta**                                                                                                                                                                                            |
+| **Crear componente frontend**                                                                                                                                                                             |
+| Crear un formulario o pantalla que permita al usuario marcar productos como descontinuados u obsoletos, mostrando notificación de confirmación y permitiendo filtrar y visualizar el catálogo por estado. |
+
+| **HU015 – Eliminación de Productos**                                                                                                                                                   |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Crear modelo**                                                                                                                                                                        |
+| **Crear serializador**                                                                                                                                                                  |
+| **Crear view**                                                                                                                                                                          |
+| **Crear ruta**                                                                                                                                                                          |
+| **Crear componente frontend**                                                                                                                                                           |
+| Crear un formulario o pantalla que permita al usuario seleccionar productos para su eliminación, mostrar un mensaje emergente de confirmación y ofrecer la opción de "deshacer" la eliminación durante un tiempo limitado. |
+
+| **HU016 – Gestión de Devolución por Clientes**                                                                                                                                                     |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Crear modelo**                                                                                                                                                                                     |
+| **Crear serializador**                                                                                                                                                                               |
+| **Crear view**                                                                                                                                                                                       |
+| **Crear ruta**                                                                                                                                                                                       |
+| **Crear componente frontend**                                                                                                                                                                        |
+| Crear un formulario o pantalla que permita al usuario registrar la devolución, mostrando un mensaje de confirmación al registrarla correctamente y permitiendo la edición o cancelación del proceso. |
+
+| **HU017 – Generación de Órdenes de Compra Automáticas**                                                                                                                                 |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Crear modelo**                                                                                                                                                                        |
+| **Crear serializador**                                                                                                                                                                  |
+| **Crear view**                                                                                                                                                                          |
+| **Crear ruta**                                                                                                                                                                          |
+| **Crear componente frontend**                                                                                                                                                           |
+| Crear un formulario o pantalla que permita al usuario revisar y ajustar las órdenes de compra generadas, mostrar notificaciones a los responsables y visualizar el historial de órdenes. |
