@@ -50,6 +50,76 @@
 | Incluir Botones “Guardar” y “Cancelar”                                                    |
 | Implementar Función de Exportación                                                        |
 
+| **HU007 – Generación de Reportes de Inventario**             |
+|--------------------------------------------------------------|
+| Crear modelo                                                 |
+| Crear serializador                                           |
+| Crear vista (APIView)                                        |
+| Crear ruta                                                   |
+| Crear componente (frontend)                                  |
+| Crear handler/guard (para autorización)                      |
+| Agregar botón nuevo (en la interfaz)                         |
+
+| **HU008 – Registro de Devoluciones de Productos**                                 |
+|-------------------------------------------------------------------------------------|
+| Crear modelo                                                                        |
+| Crear serializador                                                                  |
+| Crear vista (APIView)                                                               |
+| Crear ruta                                                                          |
+| Crear componente (frontend)                                                         |
+| Agregar lógica para registrar producto, cantidad y motivo de la devolución          |
+| Agregar lógica para indicar si el producto se reincorpora al stock o se descarta       |
+| Agregar lógica para guardar historial de devoluciones (fecha y usuario responsable)   |
+| Agregar lógica para mostrar mensaje de confirmación tras el registro exitoso          |
+| Agregar lógica para permitir editar o cancelar el registro antes de confirmar         |
+| Agregar lógica para desplegar tabla con el producto devuelto tras guardar             |
+
+| **HU009 – Control de Acceso por Roles**                                                                                                                                                                                                                                                                                   |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Crear modelo                                                                                                                                                                                                                                                                                                               |
+| Crear serializador                                                                                                                                                                                                                                                                                                         |
+| Crear vista (APIView)                                                                                                                                                                                                                                                                                                      |
+| Crear ruta                                                                                                                                                                                                                                                                                                                 |
+| Crear componente (frontend)                                                                                                                                                                                                                                                                                                |
+| Agregar lógica para asignar roles (por ejemplo, "Administrador" y "Empleado")                                                                                                                                                                                                                                               |
+| Agregar lógica para que los empleados solo puedan visualizar productos y actualizar el stock                                                                                                                                                                                                                              |
+| Agregar lógica para que solo los administradores puedan agregar o eliminar productos                                                                                                                                                                                                                                       |
+| Bloquear accesos no autorizados y mostrar mensaje de error adecuado                                                                                                                                                                                                                                                        |
+| Registrar log de todas las acciones críticas para auditoría                                                                                                                                                                                                                                                               |
+| Crear formulario de edición de permisos con botones "Guardar Cambios" y "Cancelar"                                                                                                                                                                                                                                          |
+| Actualizar roles en la base de datos al hacer clic en "Guardar Cambios" y mostrar mensaje de confirmación                                                                                                                                                                                                                    |
+| Descartar modificaciones y volver a la vista anterior al hacer clic en "Cancelar"                                                                                                                                                                                                                                           |
+| Mostrar tabla actualizada de permisos tras la edición                                                                                                                                                                                                                                                                      |
+
+| **HU010 – Gestión de Usuarios y Permisos**                                                                                                                                                                       |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Crear modelo                                                                                                                                                                                                     |
+| Crear serializador                                                                                                                                                                                               |
+| Crear vista (APIView)                                                                                                                                                                                            |
+| Crear ruta                                                                                                                                                                                                       |
+| Crear componente (frontend)                                                                                                                                                                                      |
+| Definir roles preestablecidos (administrador, encargado de inventario, auditor)                                                                                                                                  |
+| Implementar autenticación segura (usuario y contraseña)                                                                                                                                                        |
+| Asignar permisos que restrinjan el acceso a funciones críticas según rol                                                                                                                                         |
+| Permitir crear, editar y eliminar usuarios, así como asignar o modificar roles                                                                                                                                   |
+| Registrar log de acciones de administración para auditoría                                                                                                                                                     |
+| Mostrar roles y permisos asignados a cada usuario en la interfaz                                                                                                                                                  |
+| Notificar y bloquear el acceso en caso de intento de acceso no autorizado                                                                                                                                        |
+
+| **HU011 – Editar Productos**                                         |
+|----------------------------------------------------------------------|
+| Crear modelo                                                         |
+| Crear serializador                                                   |
+| Crear vista (APIView)                                                |
+| Crear ruta                                                           |
+| Crear componente (frontend)                                          |
+| Permitir modificar: nombre, código único, categoría, cantidad, precio, imagen |
+| Validar unicidad del código y valores numéricos (cantidad ≥ 0, precio > 0) |
+| Registrar fecha y usuario de edición                                 |
+| Mostrar mensaje de confirmación al actualizar producto               |
+| Agregar botón "Cancelar" para descartar cambios y volver a la vista    |
+
+
 
 | **HU012 – Control de Consumo Interno**                                                                                                       |
 |-----------------------------------------------------------------------------------------------------------------------------------------------|
