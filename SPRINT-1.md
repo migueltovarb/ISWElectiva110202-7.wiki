@@ -1,56 +1,55 @@
-**HU001**
-| **TAREA**                      | **Descripción**                                                                                                                                       |
-|--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Crear Modelo**               | Definir la clase `Producto` con campos: nombre, código único, categoría, cantidad y precio. Garantizar que el campo "código" sea único.               |
-| **Crear Serializador**         | Implementar `ProductoSerializer` para convertir los datos de producto a JSON, incluyendo validaciones (valores positivos, unicidad del código).     |
-| **Crear APIView**              | Desarrollar la vista (por ejemplo, `ProductoCreateView`) para manejar solicitudes de registro de productos y devolver mensajes de éxito o error.      |
-| **Crear la Ruta**              | Configurar la URL que apunte a la APIView (ej. `path('api/productos/', ProductoCreateView.as_view())`).                                              |
-| **Crear Componente Frontend**  | Diseñar el formulario de registro de productos con campos para nombre, código, categoría (dropdown), cantidad y precio, junto con botones Guardar y Cancelar. |
-| **Crear Handler “Guardar”**    | Implementar la lógica para enviar los datos del formulario a la API, mostrando mensajes de confirmación ("Producto registrado correctamente") o error.|
-| **Agregar Botón “Nuevo Producto”** | Incluir un botón en la interfaz principal que abra el formulario de registro de productos.                                                     |
-**HU002**
-| **Tarea**                         | **Descripción**                                                                                                                                                                 |
-|-----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Crear/Actualizar Modelo**       | Modificar la lógica del modelo de Producto para permitir la actualización de la cantidad, asegurando que el campo “cantidad” se actualice correctamente y no acepte valores negativos. |
-| **Crear Serializador**            | Implementar un serializador que gestione la actualización de la cantidad, incluyendo validaciones para que no se ingresen valores negativos y registrando fecha y usuario.       |
-| **Crear APIView**                 | Desarrollar la vista (por ejemplo, `StockUpdateView`) que reciba la nueva cantidad, valide la operación y actualice el stock en la base de datos, generando alertas si es necesario. |
-| **Crear la Ruta**                 | Configurar la URL que apunte a la APIView de actualización del stock (por ejemplo, `path('api/stock/update/', StockUpdateView.as_view())`).                                     |
-| **Crear Componente Frontend**     | Diseñar un formulario o panel para actualizar el stock, con controles para aumentar/disminuir la cantidad y que muestre el stock actual y el nuevo valor a ingresar.          |
-| **Implementar Handler “Actualizar”** | Programar la lógica que, al presionar “Guardar”, envíe los datos al backend y maneje la respuesta, mostrando un mensaje de confirmación o error, y permitiendo revertir cambios en caso de fallo. |
-| **Agregar Botones de Acción**     | Incluir botones “Guardar” (para confirmar la actualización y registrar el cambio) y “Cancelar” (para descartar la modificación), ubicados de forma clara en el componente.        |
-**HU003**
-| **Tarea**                             | **Descripción**                                                                                                                                                                                          |
-|---------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Crear/Actualizar Modelo**           | Definir o modificar la clase `Producto` para incluir un campo de "umbral" y un indicador de "estado de alerta" (por ejemplo, “Bajo” o “Normal”).                                                         |
-| **Crear Serializador**                | Implementar `ProductoNotificacionSerializer` que gestione la conversión a JSON, incluyendo validaciones y la actualización del estado de alerta según el umbral configurado.                           |
-| **Crear APIView**                     | Desarrollar la vista (por ejemplo, `NotificacionStockView`) que verifique el stock de cada producto, compare con el umbral, genere la notificación en la plataforma y envíe el correo al admin.      |
-| **Crear la Ruta**                     | Configurar la URL que apunte a la APIView de notificación de stock bajo (por ejemplo, `path('api/notificaciones/', NotificacionStockView.as_view())`).                                                 |
-| **Crear Componente Frontend**         | Diseñar un panel o sección en la interfaz (en React u otro framework) para mostrar las notificaciones de stock bajo, presentando nombre del producto, stock actual y umbral configurado.             |
-| **Implementar Lógica de Notificación**| Programar la lógica que, al detectar que el stock de un producto es inferior al umbral, actualice el estado del producto, despliegue la notificación y envíe el correo electrónico al administrador.|
-| **Desplegar Tabla de Stock al Restablecer** | Programar la funcionalidad que, una vez que el stock se reestablezca por encima del umbral, muestre automáticamente una tabla actualizada de stock en la interfaz, evidenciando el cambio de estado.  |
-**HU004**
-| **Tarea**                         | **Descripción**                                                                                                                                                                           |
-|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Crear/Actualizar Modelo (Usuarios)** | Definir la clase `Usuario` con campos obligatorios: nombre, correo electrónico, contraseña, rol (predeterminado "Usuario") y fecha de registro (automática). Asegurar la unicidad del correo. |
-| **Crear Serializador**            | Implementar `UsuarioSerializer` para convertir los datos de usuario a JSON y viceversa, incluyendo validaciones para correo único y requisitos mínimos de contraseña (mínimo 8 caracteres, combinación de mayúsculas, minúsculas y números). |
-| **Crear APIView**                 | Desarrollar la vista (por ejemplo, `UsuarioCreateView`) para manejar el registro de usuarios, gestionar el envío de correo de confirmación y redirigir al usuario a la página de inicio de sesión una vez confirmado. |
-| **Crear Rutas**                   | Configurar la ruta correspondiente en el backend (por ejemplo, `path('api/usuarios/', UsuarioCreateView.as_view())`) para exponer el endpoint de registro de usuarios.             |
-| **Crear Componente Frontend**     | Diseñar el formulario de registro de usuarios (campos: nombre, correo, contraseña) con botones “Registrar” y “Cancelar”, mostrando indicadores claros para los campos obligatorios.   |
-| **Implementar Handler "Registrar"** | Programar la lógica que, al presionar “Registrar”, envíe la información al backend, gestione la respuesta y active el envío de un correo de confirmación.                              |
-| **Agregar Botón "Nuevo Usuario"** | Incluir un botón en la interfaz principal que abra el formulario de registro de usuarios.                                                                                                  
-|
-| **Desplegar Tabla de Usuarios**   | Al guardar el nuevo usuario, actualizar la interfaz para desplegar automáticamente una tabla que liste todos los usuarios registrados, mostrando datos como nombre, correo, rol y fecha de registro. |
-**HU005**
-| **Tarea**                                      | **Descripción**                                                                                                                                                                         |
-|------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Crear/Actualizar Modelo (Movimiento)**       | Definir el modelo para movimientos de inventario, incluyendo campos: fecha, producto, cantidad, tipo (entrada o salida) y usuario responsable. Garantizar que los registros sean inmutables. |
-| **Crear Serializador**                         | Implementar el serializador para movimientos, que convierta los datos a JSON y aplique las validaciones necesarias para la inmutabilidad.                                              |
-| **Crear APIView**                              | Desarrollar la vista para consultar movimientos, aplicando filtros por fecha, producto y tipo; asegurando la actualización en tiempo real de la información.                          |
-| **Crear Rutas**                                | Configurar la URL correspondiente para acceder al endpoint de movimientos (por ejemplo, `path('api/movimientos/', MovimientoAPIView.as_view())`).                                     |
-| **Crear Componente Frontend (Tabla)**          | Diseñar una tabla interactiva que muestre los movimientos con columnas: fecha, producto, cantidad, tipo y usuario.                                                                      |
-| **Implementar Panel de Filtros**               | Crear un panel de filtros en el frontend con controles para filtrar por fecha, producto y tipo (entrada/salida).                                                                          |
-| **Incluir Botones “Guardar” y “Cancelar”**       | Agregar botones en el formulario de registro de un nuevo movimiento: “Guardar” para confirmar y registrar el movimiento, y “Cancelar” para descartar la operación.                  |
-| **Implementar Función de Exportación**         | Desarrollar la funcionalidad que, al hacer clic en “Exportar a PDF/Excel”, despliegue una tabla con los movimientos actuales para luego completar la exportación.                   |
+| **HU001 – Registro de Producto**                                                        |
+|-------------------------------------------------------------------------------------------|
+| **Crear Modelo**                                                                          |
+| **Crear Serializador**                                                                    |
+| **Crear APIView**                                                                         |
+| **Crear la Ruta**                                                                         |
+| **Crear Componente Frontend**                                                             |
+| Crear Handler “Guardar”                                                                   |
+| Agregar Botón “Nuevo Producto”                                                            |
+
+| **HU002 – Actualización de Stock**                                                        |
+|-------------------------------------------------------------------------------------------|
+| **Crear/Actualizar Modelo**                                                               |
+| **Crear Serializador**                                                                    |
+| **Crear APIView**                                                                         |
+| **Crear la Ruta**                                                                         |
+| **Crear Componente Frontend**                                                             |
+| Implementar Handler “Actualizar”                                                          |
+| Agregar Botones de Acción                                                                   |
+
+| **HU003 – Notificación de Stock Bajo**                                                    |
+|-------------------------------------------------------------------------------------------|
+| **Crear/Actualizar Modelo**                                                               |
+| **Crear Serializador**                                                                    |
+| **Crear APIView**                                                                         |
+| **Crear la Ruta**                                                                         |
+| **Crear Componente Frontend**                                                             |
+| Implementar Lógica de Notificación                                                        |
+| Desplegar Tabla de Stock al Restablecer                                                   |
+
+| **HU004 – Registro de Usuario**                                                           |
+|-------------------------------------------------------------------------------------------|
+| **Crear/Actualizar Modelo (Usuarios)**                                                    |
+| **Crear Serializador**                                                                    |
+| **Crear APIView**                                                                         |
+| **Crear Rutas**                                                                           |
+| **Crear Componente Frontend**                                                             |
+| Implementar Handler "Registrar"                                                           |
+| Agregar Botón "Nuevo Usuario"                                                             |
+| Desplegar Tabla de Usuarios                                                               |
+
+| **HU005 – Gestión de Movimientos de Inventario**                                          |
+|-------------------------------------------------------------------------------------------|
+| **Crear/Actualizar Modelo (Movimiento)**                                                  |
+| **Crear Serializador**                                                                    |
+| **Crear APIView**                                                                         |
+| **Crear Rutas**                                                                           |
+| **Crear Componente Frontend (Tabla)**                                                     |
+| Implementar Panel de Filtros                                                              |
+| Incluir Botones “Guardar” y “Cancelar”                                                    |
+| Implementar Función de Exportación                                                        |
+
 
 | **HU012 – Control de Consumo Interno**                                                                                                       |
 |-----------------------------------------------------------------------------------------------------------------------------------------------|
