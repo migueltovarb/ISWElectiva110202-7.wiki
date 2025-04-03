@@ -50,6 +50,17 @@
 | Incluir Botones “Guardar” y “Cancelar”                                                    |
 | Implementar Función de Exportación                                                        |
 
+| **HU006 – Búsqueda y Filtrado de Productos**                                    |
+|---------------------------------------------------------------------------------|
+| Crear/Actualizar Modelo                                                         |
+| Crear Serializador                                                              |
+| Crear APIView                                                                   |
+| Crear la Ruta                                                                   |
+| Crear Componente Frontend                                                       |
+| Implementar Lógica de Actualización en Tiempo Real                              |
+| Desplegar Tabla de Resultados                                                  |
+
+
 | **HU007 – Generación de Reportes de Inventario**             |
 |--------------------------------------------------------------|
 | Crear modelo                                                 |
