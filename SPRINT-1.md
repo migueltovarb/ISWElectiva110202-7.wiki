@@ -18,4 +18,14 @@
 | **Crear Componente Frontend**     | Diseñar un formulario o panel para actualizar el stock, con controles para aumentar/disminuir la cantidad y que muestre el stock actual y el nuevo valor a ingresar.          |
 | **Implementar Handler “Actualizar”** | Programar la lógica que, al presionar “Guardar”, envíe los datos al backend y maneje la respuesta, mostrando un mensaje de confirmación o error, y permitiendo revertir cambios en caso de fallo. |
 | **Agregar Botones de Acción**     | Incluir botones “Guardar” (para confirmar la actualización y registrar el cambio) y “Cancelar” (para descartar la modificación), ubicados de forma clara en el componente.        |
+**HU003**
+| **Tarea**                             | **Descripción**                                                                                                                                                                                          |
+|---------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Crear/Actualizar Modelo**           | Definir o modificar la clase `Producto` para incluir un campo de "umbral" y un indicador de "estado de alerta" (por ejemplo, “Bajo” o “Normal”).                                                         |
+| **Crear Serializador**                | Implementar `ProductoNotificacionSerializer` que gestione la conversión a JSON, incluyendo validaciones y la actualización del estado de alerta según el umbral configurado.                           |
+| **Crear APIView**                     | Desarrollar la vista (por ejemplo, `NotificacionStockView`) que verifique el stock de cada producto, compare con el umbral, genere la notificación en la plataforma y envíe el correo al admin.      |
+| **Crear la Ruta**                     | Configurar la URL que apunte a la APIView de notificación de stock bajo (por ejemplo, `path('api/notificaciones/', NotificacionStockView.as_view())`).                                                 |
+| **Crear Componente Frontend**         | Diseñar un panel o sección en la interfaz (en React u otro framework) para mostrar las notificaciones de stock bajo, presentando nombre del producto, stock actual y umbral configurado.             |
+| **Implementar Lógica de Notificación**| Programar la lógica que, al detectar que el stock de un producto es inferior al umbral, actualice el estado del producto, despliegue la notificación y envíe el correo electrónico al administrador.|
+| **Desplegar Tabla de Stock al Restablecer** | Programar la funcionalidad que, una vez que el stock se reestablezca por encima del umbral, muestre automáticamente una tabla actualizada de stock en la interfaz, evidenciando el cambio de estado.  |
 
