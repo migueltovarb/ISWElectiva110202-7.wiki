@@ -28,7 +28,7 @@
 | **Crear Componente Frontend**         | Diseñar un panel o sección en la interfaz (en React u otro framework) para mostrar las notificaciones de stock bajo, presentando nombre del producto, stock actual y umbral configurado.             |
 | **Implementar Lógica de Notificación**| Programar la lógica que, al detectar que el stock de un producto es inferior al umbral, actualice el estado del producto, despliegue la notificación y envíe el correo electrónico al administrador.|
 | **Desplegar Tabla de Stock al Restablecer** | Programar la funcionalidad que, una vez que el stock se reestablezca por encima del umbral, muestre automáticamente una tabla actualizada de stock en la interfaz, evidenciando el cambio de estado.  |
-
+**HU004**
 | **Tarea**                         | **Descripción**                                                                                                                                                                           |
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Crear/Actualizar Modelo (Usuarios)** | Definir la clase `Usuario` con campos obligatorios: nombre, correo electrónico, contraseña, rol (predeterminado "Usuario") y fecha de registro (automática). Asegurar la unicidad del correo. |
@@ -37,8 +37,10 @@
 | **Crear Rutas**                   | Configurar la ruta correspondiente en el backend (por ejemplo, `path('api/usuarios/', UsuarioCreateView.as_view())`) para exponer el endpoint de registro de usuarios.             |
 | **Crear Componente Frontend**     | Diseñar el formulario de registro de usuarios (campos: nombre, correo, contraseña) con botones “Registrar” y “Cancelar”, mostrando indicadores claros para los campos obligatorios.   |
 | **Implementar Handler "Registrar"** | Programar la lógica que, al presionar “Registrar”, envíe la información al backend, gestione la respuesta y active el envío de un correo de confirmación.                              |
-| **Agregar Botón "Nuevo Usuario"** | Incluir un botón en la interfaz principal que abra el formulario de registro de usuarios.                                                                                                  |
+| **Agregar Botón "Nuevo Usuario"** | Incluir un botón en la interfaz principal que abra el formulario de registro de usuarios.                                                                                                  
+|
 | **Desplegar Tabla de Usuarios**   | Al guardar el nuevo usuario, actualizar la interfaz para desplegar automáticamente una tabla que liste todos los usuarios registrados, mostrando datos como nombre, correo, rol y fecha de registro. |
+**HU005**
 | **Tarea**                                      | **Descripción**                                                                                                                                                                         |
 |------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Crear/Actualizar Modelo (Movimiento)**       | Definir el modelo para movimientos de inventario, incluyendo campos: fecha, producto, cantidad, tipo (entrada o salida) y usuario responsable. Garantizar que los registros sean inmutables. |
