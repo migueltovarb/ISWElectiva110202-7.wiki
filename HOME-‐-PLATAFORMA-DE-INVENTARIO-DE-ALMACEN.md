@@ -1,6 +1,6 @@
 # PLATAFORMA DE INVENTARIO DE ALMACÉN
 
-## HISTORIAS DE USUARIO
+## HISTORIAS DE USUARIO (HU)
 
 
 | **HISTORIA DE USUARIO**                    | **NOMBRE**                                                                                                                                                       |
